@@ -134,6 +134,10 @@ nav.tabs{position:relative;z-index:6}
 .check:has(input:checked){background:var(--tint-done)}
 .check:has(input:checked) .box{background:var(--ok);box-shadow:none}
 .check:has(input:checked) .box svg{clip-path:inset(0 0 0 0)}
+.check.miss:has(input:checked){background:var(--tint-avoid)}
+.check.miss:has(input:checked) .box{background:var(--error)}
+.check.miss .box svg{color:var(--surface-raised)}
+.check.miss .sess{margin-left:auto}
 .check:has(input:focus-visible){outline:3px solid var(--accent);outline-offset:2px}
 .check:has(input:disabled){cursor:default;opacity:.6}
 
@@ -381,7 +385,7 @@ dialog.sheet:not([open])::backdrop{opacity:0}
 <div class="toast" id="toast" role="status" aria-live="polite"><span class="t-label" id="toast-text"></span><button class="btn quiet t-label" id="toast-act" type="button"></button></div>
 
 <script>
-const COPY = {"food.title": "Food", "thali.name": "Your plate: half salad, a quarter protein, a quarter rice or roti", "rule.salad": "Half: salad", "rule.protein": "Quarter: protein", "rule.carb": "Quarter: rice or roti", "bfast.title": "Breakfast: pick any one", "snacks.title": "Snacks: pick 2 a day", "recipes.title": "Recipes, easiest first", "drinks.title": "What to drink", "hands.title": "How much, by hand", "traps.title": "Easy traps", "jump.bfast": "Breakfasts", "jump.snacks": "Snacks", "jump.recipes": "Recipes", "jump.drinks": "Drinks", "jump.hands": "Portions", "guide.title": "Guide", "targets.cal.label": "calories a day", "targets.protein.label": "protein a day", "targets.steps.label": "steps a day", "targets.gym.label": "gym a week", "rules.title": "Only 4 rules", "train.title": "Training 6 days", "form.title": "Is my form right?", "videos.title": "Learning from videos", "library.title": "All 21 exercises", "progress.title": "Progress", "latest.caption": "kg now", "lost.caption": "kg lost since 121", "avg.caption": "7-day average", "togo.caption": "kg to go to 75", "kg.label": "kg", "kg.placeholder": "120.4", "date.label": "Date", "kg.error": "Enter a weight between 60 and 130", "minus.name": "0.1 kg less", "plus.name": "0.1 kg more", "log.cta[idle]": "Save weigh-in", "log.cta[busy]": "Saving", "log.hint": "Or drag the pin", "pin.name": "Weight pin", "stack.name": "Weight stack, 120 to 75 kg", "stack.value": "{weight.latest} kg", "trend.title": "Trend", "trend.name": "Weight trend", "trend.value": "From 121 to {weight.latest} kg", "trend.empty": "Starts with your first weigh-in", "week.title": "This week", "week.name": "Checklist ticks for the last 7 days", "week.value": "{week.total} of 42 ticked", "list.title": "All weigh-ins", "remove.cta": "Remove", "remove.name": "Remove this weigh-in", "saved.toast": "Saved {weight.latest} kg", "tab.today": "Today", "tab.food": "Food", "tab.progress": "Progress", "tab.guide": "Guide", "close.name": "Close", "rest.name": "Rest between sets", "undo": "Undo", "save.error": "Couldn't save. Check your connection and try again.", "save.offline": "Sign in to claude.ai to save", "loading.slow": "Your log is taking a while to load. What you see may be out of date.", "chips.name": "Day", "ex.setup.title": "Set it up", "ex.how.title": "How to do it", "ex.avoid.title": "Avoid", "ex.musclewiki": "MuscleWiki video", "ex.youtube": "YouTube", "ex.copy": "Link not opening? Copy it", "ex.copied": "Copied", "ex.stop": "Stop on sharp pain, dizziness or chest pain", "plate.name": "Rotation plate", "plate.value": "{view.dayname}: {view.session}. Next: {plate.next}", "missed.cta[training]": "Missed today", "missed.cta[missed]": "Not missed", "missed.note": "{view.session} moves to {view.nextday}", "missed.toast": "Marked as missed", "warmup.name": "Bike warm-up", "rest.body": "No weights. Walk 12k steps and do the boil prep.", "check.title": "Today's checklist", "check.note": "5 of 6 most days is a great week"};
+const COPY = {"food.title": "Food", "thali.name": "Your plate: half salad, a quarter protein, a quarter rice or roti", "rule.salad": "Half: salad", "rule.protein": "Quarter: protein", "rule.carb": "Quarter: rice or roti", "bfast.title": "Breakfast: pick any one", "snacks.title": "Snacks: pick 2 a day", "recipes.title": "Recipes, easiest first", "drinks.title": "What to drink", "hands.title": "How much, by hand", "traps.title": "Easy traps", "jump.bfast": "Breakfasts", "jump.snacks": "Snacks", "jump.recipes": "Recipes", "jump.drinks": "Drinks", "jump.hands": "Portions", "guide.title": "Guide", "targets.cal.label": "calories a day", "targets.protein.label": "protein a day", "targets.steps.label": "steps a day", "targets.gym.label": "gym a week", "rules.title": "Only 4 rules", "train.title": "Training 6 days", "form.title": "Is my form right?", "videos.title": "Learning from videos", "library.title": "All 21 exercises", "progress.title": "Progress", "latest.caption": "kg now", "lost.caption": "kg lost since 121", "avg.caption": "7-day average", "togo.caption": "kg to go to 75", "kg.label": "kg", "kg.placeholder": "120.4", "date.label": "Date", "kg.error": "Enter a weight between 60 and 130", "minus.name": "0.1 kg less", "plus.name": "0.1 kg more", "log.cta[idle]": "Save weigh-in", "log.cta[busy]": "Saving", "log.hint": "Or drag the pin", "pin.name": "Weight pin", "stack.name": "Weight stack, 120 to 75 kg", "stack.value": "{weight.latest} kg", "trend.title": "Trend", "trend.name": "Weight trend", "trend.value": "From 121 to {weight.latest} kg", "trend.empty": "Starts with your first weigh-in", "week.title": "This week", "week.name": "Checklist ticks for the last 7 days", "week.value": "{week.total} of 42 ticked", "list.title": "All weigh-ins", "remove.cta": "Remove", "remove.name": "Remove this weigh-in", "saved.toast": "Saved {weight.latest} kg", "tab.today": "Today", "tab.food": "Food", "tab.progress": "Progress", "tab.guide": "Guide", "close.name": "Close", "rest.name": "Rest between sets", "undo": "Undo", "save.error": "Couldn't save. Check your connection and try again.", "save.offline": "Sign in to claude.ai to save", "loading.slow": "Your log is taking a while to load. What you see may be out of date.", "chips.name": "Day", "ex.setup.title": "Set it up", "ex.how.title": "How to do it", "ex.avoid.title": "Avoid", "ex.musclewiki": "MuscleWiki video", "ex.youtube": "YouTube", "ex.copy": "Link not opening? Copy it", "ex.copied": "Copied", "ex.stop": "Stop on sharp pain, dizziness or chest pain", "plate.name": "Rotation plate", "plate.value": "{view.dayname}: {view.session}. Next: {plate.next}", "missed.cta": "Missed a day", "missed.title": "Which days did you miss?", "missed.hint": "Tick each day you missed. The plan picks up where you left off.", "missed.day": "Missed", "missed.next": "Next session: {view.session}, {view.nextday}", "missed.note": "{view.session} moves to {view.nextday}", "warmup.name": "Bike warm-up", "rest.body": "No weights. Walk 12k steps and do the boil prep.", "check.title": "Today's checklist", "check.note": "5 of 6 most days is a great week"};
 const ON_CLAUDE = false;
 /* Plan data, copied verbatim from the original page (Gym web.html). */
 const DAYS=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
@@ -474,11 +478,11 @@ const MW={legpress:"machine-leg-press",chestpress:"machine-chest-press",incline:
 const HAB=["Protein at all meals","12,000 steps","3 litres of water","Gym session or rest-day walk","No sugary drinks","7–8 hours of sleep"];
 
 /* Plan sentences from the original page. Changed: "Meals tab" is now the Food tab; the missed-day rule now points
-   at the Missed today button (missed days are saved by the page instead of being sent to Claude). */
+   at the Missed a day button (missed days are saved by the page instead of being sent to Claude). */
 const TEXT={
  pace:"Expect about 0.75–1 kg a week, a little faster in the first two weeks. At that pace 75 kg is roughly a year away, and that's the pace that stays off.",
  rules:[["Eat from the Food tab.","The portions are already set to land near 2,200. No counting needed."],["Protein at every meal, half the plate salad.","Eggs, chicken, daal, chana or dahi. This is what stops the hunger."],["Walk and lift.","12k steps every day, weights 6 days a week. Lifting keeps muscle while fat comes off."],["Weigh in 2–3 mornings a week.","Watch the weekly average. Stuck for 3 weeks? Cut a little rice or roti."]],
- train:[["First 2 weeks: 2 sets, not 3.","Your body is new to this. Add the third set from week 3."],["Go heavier only when it's easy.","When all sets hit the top rep number with clean form, move the pin one step heavier next time."],["Missed a day? Tap Missed today.","The plan waits and picks up where you left off. Never double up two sessions in one day to catch up."],["Sunday is real rest.","Walk your steps, no weights. Sleep 7–8 hours, because that's when muscle recovers."]],
+ train:[["First 2 weeks: 2 sets, not 3.","Your body is new to this. Add the third set from week 3."],["Go heavier only when it's easy.","When all sets hit the top rep number with clean form, move the pin one step heavier next time."],["Missed a day? Tap Missed a day on Today.","The plan waits and picks up where you left off. Never double up two sessions in one day to catch up."],["Sunday is real rest.","Walk your steps, no weights. Sleep 7–8 hours, because that's when muscle recovers."]],
  form:["You feel it in the muscle, not in your knees, elbows or lower back","You lower the weight slowly, about 2 seconds, and the plates never slam","The last 2 reps are hard, but your body doesn't swing or jerk to finish them","Your knee or elbow lines up with the machine's pivot point (often a coloured dot)","You can breathe: out when you push or pull, in when you return","Film one set on your phone from the side, or ask a trainer to watch once"],
  stop:"Stop if you feel sharp pain, dizziness or chest pain. Normal muscle soreness for 1–2 days after is fine.",
  videos:"Start with MuscleWiki. Each exercise links to its own page with a looping video from the front and side, the muscles it works highlighted on a body map, and written steps. Watch it at home, then once more at the gym before your first set. Copy the setup in order: seat height, pad position, foot or hand position, then the movement. Use the YouTube button when you want a longer explanation or a coach talking through mistakes.",
@@ -688,8 +692,9 @@ function drawPlate() {
     const lab = plateLabels.children[j], [lx, ly] = polar(PL.rl, centre);
     lab.style.left = `${(lx * k).toFixed(1)}px`; lab.style.top = `${(ly * k).toFixed(1)}px`;
     const focus = lit > 0.5;
-    if (lab.dataset.focus !== String(focus) || lab.dataset.key !== w.key) {
-      lab.dataset.focus = String(focus); lab.dataset.key = w.key;
+    const key = `${w.name} ${w.day}`;
+    if (lab.dataset.focus !== String(focus) || lab.dataset.key !== key) {
+      lab.dataset.focus = String(focus); lab.dataset.key = key;
       lab.classList.toggle("focus", focus);
       const isToday = w.day === "Today";
       lab.querySelector("b").textContent = focus && isToday ? w.day : w.name;
@@ -716,7 +721,7 @@ function lookAt(k, opts) {
   k = Math.max(0, Math.min(max, k));
   const changed = k !== S.look;
   S.look = k; turnTo(-60 * k, opts);
-  $("#missed").style.visibility = todayState() === "rest" || k > 0 ? "hidden" : "visible";
+  $("#missed").style.visibility = k > 0 ? "hidden" : "visible";
   if (changed) dissolveSession();
   plate.setAttribute("aria-valuenow", String(k));
   plate.setAttribute("aria-valuetext", plateValue());
@@ -813,7 +818,7 @@ function dissolveSession() {
 function renderPlateData() {
   const st = todayState();
   const ns = nextSessions(S.today, 6);
-  wedgeData = ns.map((x, j) => ({ key: x.date, index: x.index, name: SESS[x.index].t, family: FAMILY(x.index), date: x.date,
+  wedgeData = ns.map((x, j) => ({ index: x.index, name: SESS[x.index].t, family: FAMILY(x.index), date: x.date,
     day: j === 0 && st === "training" ? "Today" : dayWord(x.date), dayLong: x.date === S.today ? "Today" : x.date === addDays(S.today, 1) ? "Tomorrow" : WDL[dow(x.date)] }));
   drawPlate();
   plate.setAttribute("aria-valuetext", plateValue());
@@ -823,19 +828,20 @@ function renderToday() {
   const st = todayState();
   $("#date").textContent = fmtLong(S.today);
   const m = $("#missed");
-  m.textContent = st === "missed" ? t("missed.cta[missed]") : t("missed.cta[training]");
-  m.style.visibility = st === "rest" || S.look > 0 ? "hidden" : "visible";
+  m.textContent = t("missed.cta");
+  m.style.visibility = S.look > 0 ? "hidden" : "visible";
   $("#rest-body").textContent = t("rest.body");
   renderPlateData();
   renderSessionList();
   renderHabits();
 }
+const TICK = `<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 function renderHabits() {
   $("#check-title").textContent = t("check.title");
   $("#check-note").textContent = t("check.note");
   const on = new Set(S.days.get(S.today)?.habits || []), off = S.sync === "offline" || S.sync === "readonly";
   const box = $("#habits");
-  if (!box.children.length) box.innerHTML = HAB.map((h, i) => `<label class="check" for="h${i}"><input type="checkbox" id="h${i}" data-i="${i}"><span class="box"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="t-body">${esc(h)}</span></label>`).join("");
+  if (!box.children.length) box.innerHTML = HAB.map((h, i) => `<label class="check" for="h${i}"><input type="checkbox" id="h${i}" data-i="${i}"><span class="box">${TICK}</span><span class="t-body">${esc(h)}</span></label>`).join("");
   box.querySelectorAll("input").forEach((inp) => { inp.checked = on.has(+inp.dataset.i); inp.disabled = off; });
   const note = $("#today-sync");
   note.hidden = !(off || S.sync === "slow");
@@ -846,12 +852,6 @@ $("#habits").addEventListener("change", (e) => {
   e.target.checked ? set.add(i) : set.delete(i);
   cur.habits = [...set].sort((a, b) => a - b);
   S.days.set(S.today, cur); writeDay(S.today, cur); renderWeek();
-});
-$("#missed").addEventListener("click", () => {
-  const cur = { ...(S.days.get(S.today) || {}) }, was = !!cur.missed;
-  cur.missed = !was; S.days.set(S.today, cur); writeDay(S.today, cur);
-  renderToday(); rollDayLabels();
-  if (!was) toast(t("missed.toast"), t("undo"), () => { const c = { ...(S.days.get(S.today) || {}), missed: false }; S.days.set(S.today, c); writeDay(S.today, c); renderToday(); });
 });
 function rollDayLabels() {
   if (motionOff()) return;
@@ -885,11 +885,17 @@ const sheet = $("#exercise-sheet");
 const qn = (n) => n.replace(/\(.*?\)/g, "").trim();
 const yt = (n, q) => "https://www.youtube.com/results?search_query=" + encodeURIComponent(qn(n) + " " + q);
 let sheetFrom = null;
+function showSheet(title, body, from) {
+  $("#sheet-in").innerHTML = `
+    <div class="sheet-top"><h2 class="t-title" id="sheet-title">${esc(title)}</h2><button class="icon-btn" id="sheet-close" type="button" aria-label="${esc(t("close.name"))}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button></div>${body}`;
+  sheetFrom = from || null;
+  if (!sheet.open) sheet.showModal();
+  $("#sheet-close").focus({ preventScroll: true });
+}
 function openSheet(id, rx, from) {
   const m = M[id], mw = MW[id] ? "https://musclewiki.com/exercise/" + MW[id] : null, ytu = yt(m.n, "proper form tutorial");
   const [sets, rest] = (rx || "").split("|");
-  $("#sheet-in").innerHTML = `
-    <div class="sheet-top"><h2 class="t-title" id="sheet-title">${esc(m.n)}</h2><button class="icon-btn" id="sheet-close" type="button" aria-label="${esc(t("close.name"))}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button></div>
+  showSheet(m.n, `
     <p class="t-label muted" id="ex-works">${esc(m.w)}</p>
     ${sets ? `<div class="rx"><span class="t-hero">${esc(sets)}</span><span class="rest t-label">${CLOCK}${esc(rest)}</span></div>` : ""}
     <div class="group" id="ex-setup"><h3 class="t-strong" style="margin:0">${esc(t("ex.setup.title"))}</h3><p class="t-body">${esc(m.set)}</p></div>
@@ -897,11 +903,8 @@ function openSheet(id, rx, from) {
     <div class="group avoid" id="ex-avoid"><h3 class="t-strong" style="margin:0">${esc(t("ex.avoid.title"))}</h3><ul class="bullets t-label">${m.bad.map((s) => `<li>${esc(s)}</li>`).join("")}</ul></div>
     <div class="links wcr" id="ex-links">${mw ? `<a class="btn primary t-strong" id="ex-mw" href="${mw}" target="_blank" rel="noopener noreferrer">${esc(t("ex.musclewiki"))}</a>` : ""}<a class="btn secondary t-strong" id="ex-yt" href="${ytu}" target="_blank" rel="noopener noreferrer">${esc(t("ex.youtube"))}</a></div>
     <button class="btn quiet t-label" id="ex-copy" type="button" data-link="${esc(mw || ytu)}">${esc(t("ex.copy"))}</button>
-    <p class="t-small muted" id="ex-stop">${esc(t("ex.stop"))}</p>`;
-  sheetFrom = from || null;
+    <p class="t-small muted" id="ex-stop">${esc(t("ex.stop"))}</p>`, from);
   watchCramped([$("#ex-links")]);
-  if (!sheet.open) sheet.showModal();
-  $("#sheet-close").focus({ preventScroll: true });
 }
 document.addEventListener("click", (e) => {
   const row = e.target.closest(".ex-row"); if (row) openSheet(row.dataset.ex, row.dataset.rx, row);
@@ -922,6 +925,34 @@ sheet.addEventListener("close", () => { sheetFrom?.focus({ preventScroll: true }
   const end = () => { if (y0 == null) return; sheet.style.transition = ""; sheet.style.transform = ""; if (dy > 90) sheet.close(); y0 = null; };
   sheet.addEventListener("pointerup", end); sheet.addEventListener("pointercancel", end);
 })();
+
+/* ---------- missed days ---------- */
+// the last 7 days, newest first: a missed day can be marked after the fact, and the sessions since move back
+function openMissed() {
+  const off = S.sync === "offline" || S.sync === "readonly";
+  const dates = [0, 1, 2, 3, 4, 5, 6].map((n) => addDays(S.today, -n)).filter((d) => dow(d) !== 6);
+  showSheet(t("missed.title"), `
+    <p class="t-label muted">${esc(off ? t("save.offline") : t("missed.hint"))}</p>
+    <div class="checks" id="missed-days">${dates.map((d) => `<label class="check miss"><input type="checkbox" data-date="${d}"${missedOn(d) ? " checked" : ""}${off ? " disabled" : ""}><span class="box">${TICK}</span><span class="t-body">${esc(d === S.today ? "Today" : fmtShort(d))}</span><span class="t-label muted sess"></span></label>`).join("")}</div>
+    <p class="t-strong" id="missed-next" role="status"></p>`, $("#missed"));
+  renderMissed();
+}
+function renderMissed() {
+  $("#missed-days").querySelectorAll("input").forEach((inp) => {
+    const i = sessionOn(inp.dataset.date);
+    inp.closest(".check").querySelector(".sess").textContent = i === -2 ? t("missed.day") : SESS[i].t;
+  });
+  const [next] = nextSessions(S.today, 1), day = dayWord(next.date);
+  $("#missed-next").textContent = t("missed.next", { "view.session": SESS[next.index].t, "view.nextday": day === "Today" || day === "Tomorrow" ? day.toLowerCase() : WDL[dow(next.date)] });
+}
+$("#missed").addEventListener("click", openMissed);
+sheet.addEventListener("change", async (e) => {
+  const date = e.target.dataset.date; if (!date) return;
+  const cur = { ...(S.days.get(date) || {}), missed: e.target.checked };
+  S.days.set(date, cur);
+  renderMissed(); renderToday(); rollDayLabels();
+  if (!(await writeDay(date, cur)) && !VERIFY) sheet.close();   // the save error shows in the toast, under the sheet
+});
 
 /* ---------- toast ---------- */
 let toastTimer = 0, toastAct = null;
@@ -1308,14 +1339,27 @@ route(true);
 if (VERIFY && SPEC.state === "looking-ahead") lookAt(2, { instant: true });
 if (VERIFY && SPEC.state === "sheet") openSheet("incline", "3 × 10–12|90 s");
 if (VERIFY && SPEC.state === "saved") toast(t("saved.toast", { "weight.latest": "118.4" }), t("undo"), null);
-if (VERIFY && SPEC.state === "missed") toast(t("missed.toast"), t("undo"), null);
 // the daily turn: the first open of a new training day turns the plate from yesterday's wedge
-(function dailyTurn() {
+function dailyTurn() {
   if (VERIFY) return;
   let last = null; try { last = localStorage.getItem("plate-day"); } catch (e) {}
   try { localStorage.setItem("plate-day", S.today); } catch (e) {}
   if (last && last !== S.today && todayState() === "training") { turn.angle = 60; drawPlate(); setTimeout(() => turnTo(0), 250); }
-})();
+}
+dailyTurn();
+// the app can stay open for days in the background: coming back on a new day moves everything to that day
+function refreshDay() {
+  const now = isoOf(new Date());
+  if (VERIFY || document.hidden || now === S.today) return;
+  if ($("#wdate").value === S.today) $("#wdate").value = now;
+  S.today = now; S.foodDay = WD[dow(now)];
+  if (sheet.open) sheet.close();
+  lookAt(0, { instant: true });
+  renderToday(); renderFood(); renderProgress(false);
+  dailyTurn();
+}
+document.addEventListener("visibilitychange", refreshDay);
+addEventListener("pageshow", refreshDay);
 document.fonts?.ready.then(() => { textLarge(); drawPlate(); });
 connect();
 </script>

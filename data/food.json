@@ -1,0 +1,680 @@
+{
+ "targets": {
+  "kcal": [
+   2000,
+   2150
+  ],
+  "protein_g": [
+   195,
+   210
+  ],
+  "note": "Gemini's engine, as written: 2,000–2,150 kcal, 195–210 g protein, 60–70% of carbs 60–90 min pre-lift + post-lift, 40 g slow protein before sleep."
+ },
+ "day_template": [
+  {
+   "slot": "Breakfast",
+   "time": "08:00",
+   "kcal": 420,
+   "p": 40,
+   "carbs": "low",
+   "pick": "3 whole eggs + 4 egg whites bhurji + cucumber",
+   "alt": "300 g hung curd + 2 boiled eggs"
+  },
+  {
+   "slot": "Lunch",
+   "time": "13:00",
+   "kcal": 480,
+   "p": 50,
+   "carbs": "low",
+   "pick": "180 g chicken salad bowl + ½ roti + dahi",
+   "alt": "Chicken keema + peas + salad"
+  },
+  {
+   "slot": "Pre-lift",
+   "time": "16:30",
+   "kcal": 380,
+   "p": 30,
+   "carbs": "high",
+   "pick": "1 cup batch rice + 100 g chicken + 1 banana (60–90 min before lifting)",
+   "alt": "50 g oats in water + 1 scoop whey + 1 banana"
+  },
+  {
+   "slot": "Post-lift dinner",
+   "time": "19:00",
+   "kcal": 650,
+   "p": 50,
+   "carbs": "high",
+   "pick": "180 g masala chicken + 1½ cups rice + salad",
+   "alt": "Chicken fried rice (1 tsp oil) + raita"
+  },
+  {
+   "slot": "Before bed",
+   "time": "22:30",
+   "kcal": 220,
+   "p": 40,
+   "carbs": "none",
+   "pick": "300 g hung curd + ½ scoop whey/casein (40 g slow protein)",
+   "alt": "1 glass milk + 1 scoop casein"
+  }
+ ],
+ "total": {
+  "kcal": 2150,
+  "p": 210
+ },
+ "batch_prep": {
+  "when": "Sunday 17:30 + Wednesday after dinner (15 min)",
+  "steps": [
+   "1 kg boneless chicken: boil with salt, pepper, haldi, ginger-garlic for 20 min → 6 portions of ~160 g. Keep the yakhni",
+   "12 eggs: boil 10 min, cold water 5 min, fridge with shells on",
+   "3 cups rice: boil and drain, cool fast, fridge. Cooled + reheated rice is fine for 3 days",
+   "Hang 1 kg dahi in a cloth overnight → ~500 g hung curd",
+   "Chop a tub of cucumber, onion, tomato with lemon and salt"
+  ],
+  "boxes": "6 lunch boxes: 160 g chicken + 1 cup rice + salad. Grab one each morning."
+ },
+ "new_recipes": [
+  {
+   "n": "Chicken rice bowl (5 min assembly)",
+   "t": "5 min",
+   "kcal": 550,
+   "p": 50,
+   "ing": [
+    "160 g batch chicken",
+    "1 cup batch rice",
+    "Cucumber, onion, tomato",
+    "Lemon, chaat masala, 2 tbsp dahi"
+   ],
+   "st": [
+    "Microwave rice and chicken 2 min",
+    "Top with salad, lemon, chaat masala",
+    "Spoon dahi on the side"
+   ],
+   "tip": "Add a boiled egg for +6 g protein."
+  },
+  {
+   "n": "Chicken fried rice (1 tsp oil)",
+   "t": "12 min",
+   "kcal": 600,
+   "p": 52,
+   "ing": [
+    "160 g batch chicken, shredded",
+    "1 cup cold batch rice",
+    "2 eggs",
+    "Onion, capsicum, peas, carrot",
+    "1 tsp oil, soy sauce, black pepper, green chilli"
+   ],
+   "st": [
+    "Heat oil on high, scramble the eggs 1 min, push aside",
+    "Add vegetables 3 min",
+    "Add rice and chicken, soy sauce, pepper; toss 4 min"
+   ],
+   "tip": "Cold rice fries better — a reason to batch-cook it."
+  },
+  {
+   "n": "Chicken keema + peas",
+   "t": "20 min",
+   "kcal": 380,
+   "p": 48,
+   "ing": [
+    "200 g chicken mince",
+    "1 onion, 1 tomato, ½ cup peas",
+    "1 tsp oil, ginger-garlic, salt, red chilli, garam masala"
+   ],
+   "st": [
+    "Onion in oil 3 min",
+    "Mince + ginger-garlic, break it up, 6 min",
+    "Tomato, spices, peas, splash of water, cover 8 min"
+   ],
+   "tip": "Eat with 1 roti or ¾ cup rice."
+  },
+  {
+   "n": "Yakhni pulao (light)",
+   "t": "30 min",
+   "kcal": 520,
+   "p": 45,
+   "ing": [
+    "1 cup rice soaked 20 min",
+    "2 cups yakhni from batch chicken",
+    "150 g batch chicken",
+    "1 tsp oil, zeera, whole spices, 1 onion"
+   ],
+   "st": [
+    "Oil + zeera + whole spices + onion till golden",
+    "Add chicken and drained rice, stir 1 min",
+    "Add hot yakhni, salt, cook covered on lowest flame 15 min"
+   ],
+   "tip": "Pulao flavour for 1 tsp oil instead of 4 tbsp."
+  },
+  {
+   "n": "Chicken tikka wrap",
+   "t": "10 min",
+   "kcal": 480,
+   "p": 48,
+   "ing": [
+    "160 g pan tikka (or batch chicken + tikka masala)",
+    "1 roti",
+    "Onion, cucumber, mint-dahi chutney"
+   ],
+   "st": [
+    "Warm the roti",
+    "Spread chutney, add chicken and salad",
+    "Roll tight, wrap in foil"
+   ],
+   "tip": "Packs well for lunch."
+  },
+  {
+   "n": "Egg + chicken shakshuka",
+   "t": "15 min",
+   "kcal": 420,
+   "p": 42,
+   "ing": [
+    "3 eggs",
+    "100 g batch chicken",
+    "2 tomatoes, 1 onion, 1 green chilli",
+    "1 tsp oil, zeera, red chilli"
+   ],
+   "st": [
+    "Onion and tomatoes in oil until soft, 6 min",
+    "Add chicken and spices",
+    "Make 3 wells, crack eggs in, cover 5 min"
+   ],
+   "tip": "Breakfast or dinner."
+  },
+  {
+   "n": "Protein dahi bowl",
+   "t": "2 min",
+   "kcal": 300,
+   "p": 32,
+   "ing": [
+    "1 cup hung curd",
+    "½ scoop whey (optional)",
+    "1 banana or ½ cup berries",
+    "Cinnamon"
+   ],
+   "st": [
+    "Stir whey into hung curd",
+    "Top with fruit and cinnamon"
+   ],
+   "tip": "Your 17:00 pre-gym option."
+  }
+ ],
+ "eat_out": [
+  {
+   "place": "Biryani shop",
+   "do": "1 plate, ask for chicken leg piece + raita + salad, leave the oil at the bottom",
+   "kcal": 750
+  },
+  {
+   "place": "BBQ / tikka",
+   "do": "Chicken tikka or seekh kebab + 1 roti + salad. Skip naan",
+   "kcal": 550
+  },
+  {
+   "place": "Shawarma",
+   "do": "Chicken shawarma plate, no fries, garlic sauce on the side",
+   "kcal": 600
+  }
+ ],
+ "post_meal_walks": "Walk 10 min right after breakfast, lunch and dinner (part of the 15,000 steps).",
+ "basics": [
+  {
+   "n": "Boiled eggs",
+   "lv": 1,
+   "t": "15 min",
+   "k": "78 cal · 6 g protein each",
+   "ing": [
+    "Eggs (boil 10–12 at once)",
+    "Water"
+   ],
+   "st": [
+    "Put eggs in a pot and cover with water by 2 cm",
+    "Bring to a boil, then keep boiling for 10 minutes",
+    "Move the eggs into cold water for 5 minutes",
+    "Peel and eat, or keep with shell on in the fridge for up to 5 days"
+   ],
+   "tip": "Crack and roll the egg on the counter to peel it fast. A pinch of salt and black pepper is all it needs."
+  },
+  {
+   "n": "Boiled chicken + yakhni",
+   "lv": 1,
+   "t": "30 min",
+   "k": "150 g: ~250 cal · 45 g protein",
+   "ing": [
+    "500 g boneless chicken, cut in pieces",
+    "1 tsp salt, ½ tsp black pepper, pinch of haldi",
+    "Optional: 1 tsp ginger-garlic paste, 1 bay leaf",
+    "Lemon and chaat masala to serve"
+   ],
+   "st": [
+    "Put chicken in a pot and cover with water",
+    "Add salt, pepper, haldi and the optional items",
+    "Bring to a boil and scoop off the grey foam",
+    "Turn the flame low, cover, cook 20 minutes",
+    "Cut the thickest piece. If there's no pink, it's done",
+    "Squeeze lemon and sprinkle chaat masala"
+   ],
+   "tip": "Don't throw the water away. That's yakhni: drink a bowl hot with pepper before dinner and you'll eat less. Keeps 3 days in the fridge."
+  },
+  {
+   "n": "Boiled daal",
+   "lv": 1,
+   "t": "30 min",
+   "k": "1 bowl: ~180 cal · 12 g protein",
+   "ing": [
+    "1 cup masoor or moong daal (makes ~4 bowls)",
+    "3 cups water",
+    "1 tsp salt, ½ tsp haldi, 1 green chilli",
+    "Optional: 1 chopped tomato"
+   ],
+   "st": [
+    "Wash the daal 2–3 times until the water is mostly clear",
+    "Add to a pot with water, salt, haldi, chilli and tomato",
+    "Bring to a boil, then lower the flame",
+    "Simmer 20–25 minutes, stirring now and then",
+    "If it gets too thick, add a little hot water. Mash with a spoon when soft"
+   ],
+   "tip": "Masoor and moong are the fastest and need no soaking. Squeeze lemon on top."
+  },
+  {
+   "n": "Boiled chana or lobia",
+   "lv": 1,
+   "t": "Soak overnight + 45–60 min",
+   "k": "1 cup: ~200–270 cal · 13–14 g protein",
+   "ing": [
+    "1 cup dry kala chana, white chana or lobia",
+    "Lots of water, 1 tsp salt"
+   ],
+   "st": [
+    "Soak overnight in plenty of water. They will double in size",
+    "Drain, add fresh water and salt",
+    "Boil 45–60 minutes until one squashes easily between two fingers",
+    "Pressure cooker: 4–5 whistles instead",
+    "Drain and keep in the fridge for 3 days"
+   ],
+   "tip": "No time? Buy them already boiled from the market or in a can, then rinse."
+  },
+  {
+   "n": "Boiled rice",
+   "lv": 1,
+   "t": "35 min",
+   "k": "1 cup cooked: ~200 cal · 4 g protein",
+   "ing": [
+    "1 cup rice",
+    "6 cups water, 1 tsp salt"
+   ],
+   "st": [
+    "Wash rice 3 times and soak 20 minutes",
+    "Boil the water with salt in a big pot",
+    "Add rice and boil 10–12 minutes until a grain squashes soft",
+    "Drain through a strainer"
+   ],
+   "tip": "Cool leftover rice in the fridge. It's fine to eat reheated for 2 days."
+  },
+  {
+   "n": "Oats in milk",
+   "lv": 1,
+   "t": "8 min",
+   "k": "~380 cal · 15 g protein",
+   "ing": [
+    "50 g oats (about ½ cup)",
+    "1 glass milk",
+    "1 banana",
+    "Optional: ½ tsp honey, pinch of cinnamon"
+   ],
+   "st": [
+    "Heat the milk in a pan",
+    "Add oats when it starts to bubble",
+    "Stir on low flame 3–5 minutes until thick",
+    "Top with sliced banana and honey"
+   ],
+   "tip": "Add 2 boiled eggs on the side and it becomes breakfast C."
+  },
+  {
+   "n": "Boiled potatoes and vegetables",
+   "lv": 1,
+   "t": "20 min",
+   "k": "2 potatoes: ~220 cal · 5 g protein",
+   "ing": [
+    "Potatoes, carrot, peas, cabbage",
+    "Salt, chaat masala, black pepper"
+   ],
+   "st": [
+    "Potatoes: boil whole with skin on for 20 minutes until a fork goes in easily",
+    "Vegetables: cut in pieces and boil in salted water 8–10 minutes",
+    "Drain, sprinkle salt, pepper and chaat masala"
+   ],
+   "tip": "Vegetables are your free food. Boil a big pot and add them to any meal."
+  },
+  {
+   "n": "Chana chaat",
+   "lv": 1,
+   "t": "5 min, no cooking",
+   "k": "~300 cal · 15 g protein",
+   "ing": [
+    "1 cup boiled chana",
+    "1 onion, 1 tomato, ½ cucumber, chopped",
+    "1 green chilli, fresh coriander",
+    "Lemon, chaat masala, salt"
+   ],
+   "st": [
+    "Chop everything small",
+    "Mix in a bowl with the chana",
+    "Add lemon, chaat masala and salt to taste"
+   ],
+   "tip": "Add 2 tbsp dahi or green chutney for a creamy version."
+  },
+  {
+   "n": "Hung curd",
+   "lv": 1,
+   "t": "5 min + overnight",
+   "k": "1 cup: ~150 cal · 18 g protein",
+   "ing": [
+    "500 g plain dahi",
+    "A thin clean cloth or muslin"
+   ],
+   "st": [
+    "Put the dahi in the cloth and tie it up",
+    "Hang it over a bowl in the fridge for 6–8 hours",
+    "Thick curd stays in the cloth, water drips out"
+   ],
+   "tip": "It's the cheap version of Greek yogurt with double the protein of dahi. Mix with salt, pepper and mint for a dip."
+  },
+  {
+   "n": "Raita",
+   "lv": 1,
+   "t": "5 min, no cooking",
+   "k": "~150 cal · 8 g protein",
+   "ing": [
+    "1 cup dahi",
+    "½ cucumber, grated",
+    "Salt, roasted zeera powder, mint"
+   ],
+   "st": [
+    "Whisk the dahi smooth",
+    "Mix in cucumber, salt, zeera and mint"
+   ],
+   "tip": "Goes with rice, biryani, chicken or roti."
+  },
+  {
+   "n": "Egg sandwich",
+   "lv": 1,
+   "t": "5 min",
+   "k": "~350 cal · 18 g protein",
+   "ing": [
+    "2 boiled eggs",
+    "2 tbsp dahi",
+    "Salt, black pepper, chopped onion",
+    "2 slices brown bread"
+   ],
+   "st": [
+    "Mash the eggs with a fork",
+    "Mix in dahi, salt, pepper and onion",
+    "Spread between the bread"
+   ],
+   "tip": "Add cucumber and tomato slices to make it bigger for free."
+  },
+  {
+   "n": "Chicken salad bowl",
+   "lv": 1,
+   "t": "5 min",
+   "k": "~350 cal · 45 g protein",
+   "ing": [
+    "150 g boiled chicken, torn in strips",
+    "Cucumber, tomato, onion, carrot",
+    "Lemon, chaat masala, 2 tbsp dahi"
+   ],
+   "st": [
+    "Tear the chicken into strips",
+    "Chop the vegetables",
+    "Mix everything with lemon, chaat masala and dahi"
+   ],
+   "tip": "A great no-roti dinner when you're less hungry."
+  },
+  {
+   "n": "Egg bhurji",
+   "lv": 2,
+   "t": "10 min",
+   "k": "3 eggs: ~300 cal · 19 g protein",
+   "ing": [
+    "3 eggs, beaten",
+    "1 onion, 1 tomato, 1 green chilli, chopped",
+    "1 tsp oil",
+    "Salt, pinch haldi, red chilli powder"
+   ],
+   "st": [
+    "Heat oil in a non-stick pan",
+    "Cook onion 2 minutes until soft",
+    "Add tomato, chilli, salt and spices; cook 3 minutes",
+    "Pour in the eggs and keep stirring 2–3 minutes until set"
+   ],
+   "tip": "Your first real cooking recipe. Hard to mess up."
+  },
+  {
+   "n": "Masala omelette",
+   "lv": 2,
+   "t": "8 min",
+   "k": "3 eggs: ~280 cal · 19 g protein",
+   "ing": [
+    "3 eggs",
+    "Chopped onion, tomato, green chilli, coriander",
+    "1 tsp oil, salt, black pepper"
+   ],
+   "st": [
+    "Beat eggs with everything chopped and the salt",
+    "Heat oil in a non-stick pan on medium",
+    "Pour in, tilt the pan to spread it",
+    "Cook 2 minutes, flip, cook 1 minute"
+   ],
+   "tip": "Medium flame, not high. High flame burns the outside before the inside sets."
+  },
+  {
+   "n": "Daal tadka",
+   "lv": 2,
+   "t": "5 min on top of boiled daal",
+   "k": "adds ~40 cal",
+   "ing": [
+    "Your boiled daal",
+    "1 tsp oil",
+    "½ tsp zeera, 2 cloves garlic sliced, pinch red chilli"
+   ],
+   "st": [
+    "Heat oil in a small pan",
+    "Add zeera; wait until it crackles",
+    "Add garlic until golden, then red chilli",
+    "Pour it straight onto the daal and cover for 1 minute"
+   ],
+   "tip": "Makes plain boiled daal taste like dhaba daal for one teaspoon of oil."
+  },
+  {
+   "n": "Masala chicken from boiled chicken",
+   "lv": 2,
+   "t": "12 min",
+   "k": "150 g: ~300 cal · 45 g protein",
+   "ing": [
+    "Boiled chicken pieces",
+    "1 onion, 1 tomato, chopped",
+    "1 tsp oil, 1 tsp ginger-garlic paste",
+    "Salt, red chilli, garam masala"
+   ],
+   "st": [
+    "Heat oil, cook onion 2 minutes",
+    "Add ginger-garlic, tomato and spices; cook until soft, 4 minutes",
+    "Add the boiled chicken and stir 5 minutes until coated and dry"
+   ],
+   "tip": "Turns your plain batch chicken into a different meal in 12 minutes."
+  },
+  {
+   "n": "Mix sabzi",
+   "lv": 2,
+   "t": "20 min",
+   "k": "1 bowl: ~120 cal · 4 g protein",
+   "ing": [
+    "Carrot, peas, cabbage, capsicum, a potato",
+    "1 onion, 1 tomato",
+    "1 tsp oil, salt, haldi, red chilli, zeera"
+   ],
+   "st": [
+    "Heat oil and add zeera until it crackles",
+    "Add onion 2 minutes, then tomato and spices 3 minutes",
+    "Add chopped vegetables and a splash of water",
+    "Cover and cook on low 12–15 minutes until soft"
+   ],
+   "tip": "Big bowl, few calories. Eat with roti and dahi."
+  },
+  {
+   "n": "Low-oil chicken karahi",
+   "lv": 3,
+   "t": "35 min",
+   "k": "150 g: ~330 cal · 42 g protein",
+   "ing": [
+    "500 g chicken (serves 3–4)",
+    "1 tbsp oil",
+    "3 tomatoes chopped, 1 tbsp ginger-garlic paste",
+    "3 green chillies, salt, red chilli, black pepper",
+    "Fresh ginger strips and coriander"
+   ],
+   "st": [
+    "Heat oil and cook the chicken on high 5 minutes",
+    "Add ginger-garlic paste and cook 1 minute",
+    "Add tomatoes, chillies and spices, then cover",
+    "Cook on medium 15 minutes, stirring now and then",
+    "Uncover and cook until the gravy is thick and oil shows on the side",
+    "Top with ginger and coriander"
+   ],
+   "tip": "Shop karahi uses half a cup of oil. This uses one tablespoon for the whole pot."
+  },
+  {
+   "n": "Pan chicken tikka",
+   "lv": 3,
+   "t": "1 h marinate + 20 min",
+   "k": "150 g: ~280 cal · 45 g protein",
+   "ing": [
+    "500 g boneless chicken",
+    "½ cup dahi",
+    "1 tbsp tikka masala (or red chilli, salt, garlic, lemon)",
+    "1 tsp oil"
+   ],
+   "st": [
+    "Mix chicken with dahi and masala; leave in the fridge at least 1 hour",
+    "Heat oil in a non-stick pan on medium",
+    "Lay pieces flat, cover and cook 6–8 minutes",
+    "Flip, cover, cook another 6–8 minutes until no pink inside"
+   ],
+   "tip": "Marinate the night before so dinner is only 15 minutes of cooking."
+  },
+  {
+   "n": "Egg curry",
+   "lv": 3,
+   "t": "25 min",
+   "k": "3 eggs: ~350 cal · 20 g protein",
+   "ing": [
+    "3 boiled eggs",
+    "1 onion, 2 tomatoes, 1 tsp ginger-garlic paste",
+    "1 tsp oil, salt, haldi, red chilli, garam masala"
+   ],
+   "st": [
+    "Make small cuts on the boiled eggs",
+    "Heat oil and cook onion until golden, 5 minutes",
+    "Add ginger-garlic, tomatoes and spices; cook until soft, 6 minutes",
+    "Add ½ cup water and the eggs; simmer 8 minutes"
+   ],
+   "tip": "Uses eggs you already boiled. Eat with 1 roti."
+  }
+ ],
+ "drinks": [
+  {
+   "s": "ok",
+   "n": "Water",
+   "d": "3+ litres a day. Thirst often feels like hunger.",
+   "k": "0 cal"
+  },
+  {
+   "s": "ok",
+   "n": "Green tea, no sugar",
+   "d": "Drink as much as you like.",
+   "k": "0 cal"
+  },
+  {
+   "s": "ok",
+   "n": "Black coffee, no sugar",
+   "d": "Great before the gym.",
+   "k": "~5 cal"
+  },
+  {
+   "s": "ok",
+   "n": "Chicken yakhni",
+   "d": "Hot, salty and filling before dinner.",
+   "k": "~50 cal"
+  },
+  {
+   "s": "care",
+   "n": "½ tsp honey in tea",
+   "d": "Fine to keep if it makes tea enjoyable.",
+   "k": "~30 cal"
+  },
+  {
+   "s": "care",
+   "n": "Coffee after 6 pm",
+   "d": "Hurts sleep, which raises next-day hunger.",
+   "k": "—"
+  },
+  {
+   "s": "care",
+   "n": "Milk",
+   "d": "Counts as a snack, not a drink.",
+   "k": "~150 cal/glass"
+  },
+  {
+   "s": "care",
+   "n": "Doodh patti with sugar",
+   "d": "1 cup a day max, 1 tsp sugar.",
+   "k": "~120 cal"
+  },
+  {
+   "s": "no",
+   "n": "Cold drinks, energy drinks",
+   "d": "Sugar with zero fullness.",
+   "k": "~150 cal/can"
+  },
+  {
+   "s": "no",
+   "n": "Packet or fresh juice",
+   "d": "Eat the fruit instead.",
+   "k": "~120–180 cal"
+  },
+  {
+   "s": "no",
+   "n": "Sweet lassi, milkshakes",
+   "d": "Basically a dessert.",
+   "k": "~300–450 cal"
+  },
+  {
+   "s": "no",
+   "n": "Creamer coffee, café drinks",
+   "d": "Syrup, sugar and cream add up fast.",
+   "k": "~200–400 cal"
+  }
+ ],
+ "portions": [
+  {
+   "what": "Protein",
+   "how": "Chicken piece the size and thickness of your palm, or 2–3 eggs, or 1 bowl daal",
+   "hand": "1 palm"
+  },
+  {
+   "what": "Rice / roti",
+   "how": "A fist of rice (about 1 cup), or 1 tandoor roti, or 2 slices brown bread",
+   "hand": "1 fist"
+  },
+  {
+   "what": "Salad / sabzi",
+   "how": "As much as you want. This is your free food",
+   "hand": "2 fists or more"
+  },
+  {
+   "what": "Oil / ghee",
+   "how": "About 1 teaspoon per dish when you start cooking",
+   "hand": "1 thumb tip"
+  }
+ ]
+}

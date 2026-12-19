@@ -1,0 +1,1248 @@
+{
+ "_note": "Every exercise: setup (do this before the first rep), steps, the one cue that matters most, mistakes, and swaps in order of preference. 'gym' notes are for your current gym (2-in-1 leg extension / lying leg curl, old + new multi-purpose machines).",
+ "tempo_default": "Up in 1 s, down in 2–3 s, 1 s pause in the stretch",
+ "effort": {
+  "RIR": "Reps In Reserve: how many more clean reps you could have done. RIR 1 = one more was possible. RIR 0 = the bar stopped moving.",
+  "rule": "Compounds stop at RIR 1–2. Machines and isolations go to RIR 0–1. Form breaks = the set is over, even if reps remain."
+ },
+ "exercises": [
+  {
+   "id": "chest_press",
+   "name": "Machine chest press",
+   "group": "push",
+   "muscles": [
+    "Chest",
+    "Front shoulders",
+    "Triceps"
+   ],
+   "setup": [
+    "Seat height: handles level with the middle of your chest (nipple line)",
+    "Back and head flat on the pad, feet flat",
+    "Shoulder blades pulled back and down before you grip",
+    "If the machine has a foot lever, use it to bring the handles forward so the first rep doesn't start in a deep stretch"
+   ],
+   "steps": [
+    "Press the handles forward, breathing out",
+    "Stop just before your elbows lock",
+    "Bring them back for 2–3 s until you feel the stretch across your chest",
+    "Pause 1 s, press again"
+   ],
+   "cue": "Keep your chest tall and your shoulders pinned back the whole set",
+   "mistakes": [
+    "Shoulders rolling forward at the end of the press",
+    "Seat too low, so you feel it in the front of the shoulder",
+    "Bouncing out of the stretch"
+   ],
+   "swaps": [
+    {
+     "name": "Smith machine flat press",
+     "note": "Bar touches lower chest, elbows ~45° from your body"
+    },
+    {
+     "name": "Flat dumbbell press",
+     "note": "Same cues; start 2 sizes lighter than you think"
+    },
+    {
+     "name": "Cable crossover press (standing, staggered stance)",
+     "note": "Handles at chest height on the multi-station"
+    },
+    {
+     "name": "Push-ups (feet on floor, hands on a bench if needed)",
+     "note": "Nothing free? Do these to RIR 1"
+    }
+   ],
+   "gym": "Old plate-loaded press: the stretch is deeper, so start lighter for week 1.",
+   "equipment": "Chest press machine"
+  },
+  {
+   "id": "incline_db",
+   "name": "Incline dumbbell press (30°)",
+   "group": "push",
+   "muscles": [
+    "Upper chest",
+    "Front shoulders",
+    "Triceps"
+   ],
+   "setup": [
+    "Bench on the 2nd or 3rd notch, about 30°. Steeper turns it into a shoulder press",
+    "Sit, put the dumbbells on your thighs, then kick them up one at a time as you lie back",
+    "Feet flat, small arch, shoulder blades back"
+   ],
+   "steps": [
+    "Start with dumbbells over your upper chest, palms forward, elbows ~45° from your body",
+    "Lower for 2–3 s until the dumbbells are beside your upper chest",
+    "Press up and slightly in, breathing out",
+    "Stop before the dumbbells touch"
+   ],
+   "cue": "Elbows under your wrists at the bottom",
+   "mistakes": [
+    "Bench set too steep",
+    "Elbows flared straight out to the side",
+    "Dropping the dumbbells to the floor from the top — bring them to your thighs first"
+   ],
+   "swaps": [
+    {
+     "name": "Incline machine press",
+     "note": "Seat so handles start at upper chest"
+    },
+    {
+     "name": "Smith incline press",
+     "note": "Bench at 30° inside the Smith; bar touches just below the collarbone"
+    },
+    {
+     "name": "Low-to-high cable fly",
+     "note": "Pulleys at the bottom, hands meet at chin height"
+    }
+   ],
+   "fallback": "incline_machine"
+  },
+  {
+   "id": "shoulder_press",
+   "name": "Machine shoulder press",
+   "group": "push",
+   "muscles": [
+    "Front + side shoulders",
+    "Triceps"
+   ],
+   "setup": [
+    "Seat height: handles start at ear to chin level",
+    "Back flat on the pad, ribs down"
+   ],
+   "steps": [
+    "Press up until elbows are almost straight",
+    "Lower for 2 s back to chin level",
+    "Breathe out on the way up"
+   ],
+   "cue": "Ribs down — don't arch your lower back to finish a rep",
+   "mistakes": [
+    "Arching off the pad",
+    "Only half reps at the top"
+   ],
+   "swaps": [
+    {
+     "name": "Seated dumbbell press",
+     "note": "Bench upright (one notch back from vertical)"
+    },
+    {
+     "name": "Smith seated press",
+     "note": "Bar comes down in front of your face to chin level"
+    },
+    {
+     "name": "Landmine press (one arm)",
+     "note": "Barbell in a corner if no landmine; easiest on the shoulders"
+    }
+   ],
+   "fallback": "incline_machine",
+   "equipment": "Shoulder press machine"
+  },
+  {
+   "id": "pec_deck",
+   "name": "Pec deck",
+   "group": "push",
+   "muscles": [
+    "Chest"
+   ],
+   "setup": [
+    "Seat so the handles are at chest height",
+    "Set the start position so the handles are just behind your body line (not further)",
+    "Elbows slightly bent and fixed"
+   ],
+   "steps": [
+    "Hug the handles together in front of you",
+    "Squeeze 1 s",
+    "Open slowly for 3 s to a big but comfortable stretch"
+   ],
+   "cue": "Move from the shoulders, the elbow angle never changes",
+   "mistakes": [
+    "Turning it into a press by bending the arms",
+    "Shoulders shrugging up"
+   ],
+   "swaps": [
+    {
+     "name": "Cable fly (pulleys at shoulder height)",
+     "note": "Step forward one foot, lean slightly"
+    },
+    {
+     "name": "Flat dumbbell fly",
+     "note": "Light; stop when you feel the stretch"
+    }
+   ],
+   "gym": "Many combo pec deck / reverse fly machines: for reverse fly, flip the handle lever to the front position and face the pad.",
+   "fallback": "cable_fly",
+   "equipment": "Pec deck"
+  },
+  {
+   "id": "lateral_raise",
+   "name": "Lateral raise (cable or dumbbell)",
+   "group": "push",
+   "muscles": [
+    "Side shoulders (width)"
+   ],
+   "setup": [
+    "Cable: pulley at the lowest point, stand side-on, handle in the far hand crossing in front of your body",
+    "Dumbbell: light (4–8 kg), lean slightly forward"
+   ],
+   "steps": [
+    "Raise the arm out to the side, leading with the elbow",
+    "Stop at shoulder height",
+    "Lower for 3 s"
+   ],
+   "cue": "Push the weight out to the wall, not up to the ceiling",
+   "mistakes": [
+    "Swinging your body",
+    "Shrugging (traps take over)",
+    "Going too heavy"
+   ],
+   "swaps": [
+    {
+     "name": "Lateral raise machine",
+     "note": "Pads on the outside of the elbows"
+    },
+    {
+     "name": "Lean-away dumbbell raise",
+     "note": "Hold a post with the free hand, lean out"
+    }
+   ]
+  },
+  {
+   "id": "oh_triceps",
+   "name": "Overhead cable triceps extension",
+   "group": "push",
+   "muscles": [
+    "Triceps (long head)"
+   ],
+   "setup": [
+    "Rope on the pulley at about hip height (or the lowest point)",
+    "Turn away from the stack, rope behind your head, staggered stance, lean forward",
+    "Elbows next to your head, pointing forward"
+   ],
+   "steps": [
+    "Straighten your arms forward and up",
+    "Let the rope come back behind your head for 2–3 s into a deep stretch",
+    "Elbows stay still"
+   ],
+   "cue": "Only the forearms move",
+   "mistakes": [
+    "Elbows flaring wide",
+    "Turning it into a pullover with the shoulders"
+   ],
+   "swaps": [
+    {
+     "name": "Seated overhead dumbbell extension",
+     "note": "One dumbbell held by the top plate, both hands"
+    },
+    {
+     "name": "Skull crusher to behind the head (EZ bar)",
+     "note": "Lower behind the head, not to the forehead"
+    }
+   ]
+  },
+  {
+   "id": "pushdown",
+   "name": "Cable triceps pushdown",
+   "group": "push",
+   "muscles": [
+    "Triceps"
+   ],
+   "setup": [
+    "Rope or bar on the high pulley",
+    "Step close, elbows pinned to your sides, slight forward lean"
+   ],
+   "steps": [
+    "Push down until your arms are straight, spread the rope at the bottom",
+    "Let it rise for 2 s to chest height"
+   ],
+   "cue": "Elbows glued to your ribs",
+   "mistakes": [
+    "Elbows drifting forward",
+    "Leaning over to push with bodyweight"
+   ],
+   "swaps": [
+    {
+     "name": "Triceps machine / dip machine",
+     "note": "Pin-loaded, great for drop sets"
+    },
+    {
+     "name": "Bench dips",
+     "note": "Feet on floor, knees bent to make it easier"
+    }
+   ]
+  },
+  {
+   "id": "lat_pulldown",
+   "name": "Lat pulldown (wide)",
+   "group": "pull",
+   "muscles": [
+    "Lats (back width)",
+    "Biceps"
+   ],
+   "setup": [
+    "Thigh pad snug so you don't lift off",
+    "Grip a little wider than shoulders, thumbs over or under — whichever you feel more in the back"
+   ],
+   "steps": [
+    "Chest up, slight lean back (about 15°)",
+    "Pull elbows down to your sides, bar to the top of your chest",
+    "Let the bar rise for 2–3 s until arms are fully straight and you feel the stretch under your armpits"
+   ],
+   "cue": "Think 'elbows to back pockets', not 'hands down'",
+   "mistakes": [
+    "Pulling behind the neck",
+    "Swinging back to move the weight",
+    "Stopping short at the top (lose the stretch)"
+   ],
+   "swaps": [
+    {
+     "name": "Assisted pull-up machine",
+     "note": "More assistance = easier"
+    },
+    {
+     "name": "Cable pulldown on the multi-station kneeling",
+     "note": "Kneel under the high pulley if there's no seat"
+    },
+    {
+     "name": "Band or negative pull-ups",
+     "note": "Jump up, lower for 4 s"
+    }
+   ],
+   "fallback": "close_pulldown"
+  },
+  {
+   "id": "close_pulldown",
+   "name": "Close-grip pulldown (V-handle)",
+   "group": "pull",
+   "muscles": [
+    "Lats (lower)",
+    "Mid back",
+    "Biceps"
+   ],
+   "setup": [
+    "Swap the bar for the V-handle (the same one as cable row)",
+    "Thigh pad snug"
+   ],
+   "steps": [
+    "Pull the handle to your upper chest, elbows close to the body",
+    "Slowly let it up until arms are fully straight"
+   ],
+   "cue": "Chest up to the handle",
+   "mistakes": [
+    "Rounding forward at the bottom"
+   ],
+   "swaps": [
+    {
+     "name": "Neutral-grip assisted pull-up",
+     "note": ""
+    },
+    {
+     "name": "Single-arm cable pulldown (kneeling)",
+     "note": "Great on the old multi-station"
+    }
+   ],
+   "fallback": "lat_pulldown"
+  },
+  {
+   "id": "chest_row",
+   "name": "Chest-supported row",
+   "group": "pull",
+   "muscles": [
+    "Mid back",
+    "Lats",
+    "Rear shoulders"
+   ],
+   "setup": [
+    "Machine: chest pad set so you can just reach the handles with arms straight",
+    "No machine? Incline bench at 30–45°, lie face down with two dumbbells"
+   ],
+   "steps": [
+    "Pull elbows back past your body",
+    "Squeeze shoulder blades 1 s",
+    "Reach forward for 2 s and let the shoulder blades spread"
+   ],
+   "cue": "Chest stays on the pad the whole set",
+   "mistakes": [
+    "Lifting the chest off to cheat",
+    "Short reps"
+   ],
+   "swaps": [
+    {
+     "name": "Seated cable row",
+     "note": "See below"
+    },
+    {
+     "name": "Incline-bench dumbbell row",
+     "note": "Best free-weight version"
+    },
+    {
+     "name": "T-bar / landmine row",
+     "note": "Barbell in a corner, V-handle under the bar"
+    }
+   ],
+   "fallback": "db_row",
+   "equipment": "Chest-supported row"
+  },
+  {
+   "id": "cable_row",
+   "name": "Seated cable row",
+   "group": "pull",
+   "muscles": [
+    "Mid back",
+    "Lats",
+    "Biceps"
+   ],
+   "setup": [
+    "Feet on the platform, knees slightly bent",
+    "V-handle (or wide bar for upper back)"
+   ],
+   "steps": [
+    "Sit tall, pull the handle to your belly button",
+    "Squeeze 1 s",
+    "Let your arms go straight and lean forward slightly into the stretch"
+   ],
+   "cue": "Torso moves a little, lower back never rounds",
+   "mistakes": [
+    "Leaning far back to pull",
+    "Shrugging"
+   ],
+   "swaps": [
+    {
+     "name": "Machine row",
+     "note": ""
+    },
+    {
+     "name": "One-arm dumbbell row",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "db_row",
+   "name": "One-arm dumbbell row",
+   "group": "pull",
+   "muscles": [
+    "Lats",
+    "Mid back"
+   ],
+   "setup": [
+    "Same-side knee and hand on a flat bench, other foot on the floor",
+    "Back flat like a table"
+   ],
+   "steps": [
+    "Let the dumbbell hang straight down",
+    "Pull it toward your hip in an arc",
+    "Lower slowly. All reps, then switch"
+   ],
+   "cue": "Pull to the hip, not to the shoulder",
+   "mistakes": [
+    "Twisting the torso open",
+    "Rounding the back"
+   ],
+   "swaps": [
+    {
+     "name": "Single-arm cable row",
+     "note": ""
+    },
+    {
+     "name": "Machine row one arm at a time",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "rear_delt",
+   "name": "Reverse pec deck",
+   "group": "pull",
+   "muscles": [
+    "Rear shoulders",
+    "Upper back"
+   ],
+   "setup": [
+    "Face the pad, chest against it",
+    "Handles set to the front position, at shoulder height"
+   ],
+   "steps": [
+    "Arms almost straight, sweep them out wide",
+    "Pause 1 s",
+    "Return slowly"
+   ],
+   "cue": "Push the handles away to the sides, don't pinch the shoulder blades hard",
+   "mistakes": [
+    "Going heavy and jerking",
+    "Shrugging"
+   ],
+   "swaps": [
+    {
+     "name": "Face pull",
+     "note": ""
+    },
+    {
+     "name": "Cable rear delt fly (cross the cables)",
+     "note": ""
+    },
+    {
+     "name": "Bent-over dumbbell raise",
+     "note": "Light, chest on an incline bench"
+    }
+   ],
+   "fallback": "face_pull",
+   "equipment": "Pec deck (reverse)"
+  },
+  {
+   "id": "face_pull",
+   "name": "Face pull",
+   "group": "pull",
+   "muscles": [
+    "Rear shoulders",
+    "Upper back",
+    "Posture"
+   ],
+   "setup": [
+    "Rope at face height, step back until arms are straight"
+   ],
+   "steps": [
+    "Pull the rope toward your forehead, hands ending beside your ears",
+    "Elbows high and wide",
+    "Return slowly"
+   ],
+   "cue": "Finish like a double-biceps pose",
+   "mistakes": [
+    "Elbows dropping",
+    "Leaning back"
+   ],
+   "swaps": [
+    {
+     "name": "Reverse pec deck",
+     "note": ""
+    },
+    {
+     "name": "Band pull-apart",
+     "note": ""
+    }
+   ],
+   "fallback": "rear_delt"
+  },
+  {
+   "id": "incline_curl",
+   "name": "Incline dumbbell curl",
+   "group": "pull",
+   "muscles": [
+    "Biceps (stretched)"
+   ],
+   "setup": [
+    "Bench at 45–60°, sit back, arms hang straight down behind your body line"
+   ],
+   "steps": [
+    "Curl up without moving the upper arm",
+    "Lower for 3 s all the way down to a full stretch"
+   ],
+   "cue": "Elbows stay pointing at the floor",
+   "mistakes": [
+    "Elbows swinging forward",
+    "Half reps at the bottom"
+   ],
+   "swaps": [
+    {
+     "name": "Preacher curl machine / bench",
+     "note": ""
+    },
+    {
+     "name": "Cable curl facing away (Bayesian)",
+     "note": "Low pulley behind you, step forward"
+    }
+   ]
+  },
+  {
+   "id": "hammer_curl",
+   "name": "Hammer curl",
+   "group": "pull",
+   "muscles": [
+    "Biceps",
+    "Forearms"
+   ],
+   "setup": [
+    "Stand tall, palms facing your legs"
+   ],
+   "steps": [
+    "Curl up keeping palms facing in",
+    "Lower slowly"
+   ],
+   "cue": "No swinging — if you swing, it's too heavy",
+   "mistakes": [
+    "Body swing",
+    "Rushing down"
+   ],
+   "swaps": [
+    {
+     "name": "Rope cable curl",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "leg_press",
+   "name": "Leg press (deep)",
+   "group": "legs",
+   "muscles": [
+    "Quads",
+    "Glutes",
+    "Adductors"
+   ],
+   "setup": [
+    "Back and hips flat against the pad",
+    "Feet shoulder-width in the middle of the platform (lower on the platform = more quads)",
+    "Release the safety handles only after the first push"
+   ],
+   "steps": [
+    "Lower for 2–3 s as deep as you can while your lower back stays on the pad",
+    "Push through the whole foot",
+    "Stop just before the knees lock"
+   ],
+   "cue": "Depth is set by your lower back: the moment it peels off, that's your bottom",
+   "mistakes": [
+    "Hips rolling up off the pad at the bottom",
+    "Knees caving in",
+    "Locking the knees"
+   ],
+   "swaps": [
+    {
+     "name": "Hack squat",
+     "note": "Feet slightly forward on the plate"
+    },
+    {
+     "name": "Smith machine squat",
+     "note": "Feet a half step in front of the bar"
+    },
+    {
+     "name": "Goblet squat to a box",
+     "note": "Nothing else free"
+    }
+   ],
+   "gym": "Old 45° plate-loaded sled: check the safety stops are set before loading.",
+   "fallback": "hack_squat",
+   "equipment": "Leg press"
+  },
+  {
+   "id": "smith_squat",
+   "name": "Smith / hack squat",
+   "group": "legs",
+   "muscles": [
+    "Quads",
+    "Glutes"
+   ],
+   "setup": [
+    "Smith: bar on upper back, feet a half step in front of the bar, shoulder-width",
+    "Set the safety stops just below your bottom position"
+   ],
+   "steps": [
+    "Unrack by twisting the bar, brace your stomach",
+    "Sit down between your knees for 3 s",
+    "Drive up, breathing out past the hardest point"
+   ],
+   "cue": "Knees travel forward over the toes — that's fine and it's the point",
+   "mistakes": [
+    "Heels lifting (feet too far back)",
+    "Cutting depth as you tire"
+   ],
+   "swaps": [
+    {
+     "name": "Leg press",
+     "note": ""
+    },
+    {
+     "name": "Goblet squat",
+     "note": ""
+    },
+    {
+     "name": "Bulgarian split squat",
+     "note": "One foot on a bench behind you"
+    }
+   ],
+   "fallback": "hack_squat",
+   "equipment": "Smith machine"
+  },
+  {
+   "id": "rdl",
+   "name": "Romanian deadlift (dumbbell or Smith)",
+   "group": "legs",
+   "muscles": [
+    "Hamstrings",
+    "Glutes",
+    "Lower back"
+   ],
+   "setup": [
+    "Stand tall, dumbbells in front of thighs, feet hip-width, soft knees"
+   ],
+   "steps": [
+    "Push your hips back like closing a car door with your butt",
+    "Dumbbells slide down the front of your legs",
+    "Stop when you feel a strong stretch in the back of the thighs (usually mid-shin) — back stays flat",
+    "Squeeze glutes and stand up"
+   ],
+   "cue": "Hips go back, not down. It's a hinge, not a squat",
+   "mistakes": [
+    "Rounding the lower back to reach lower",
+    "Bending the knees into a squat",
+    "Dumbbells drifting away from the legs"
+   ],
+   "swaps": [
+    {
+     "name": "45° back extension (hips over the pad)",
+     "note": "Hold a plate to the chest"
+    },
+    {
+     "name": "Cable pull-through",
+     "note": "Rope between your legs on the low pulley"
+    },
+    {
+     "name": "Smith RDL",
+     "note": "Same hinge, bar fixed"
+    }
+   ]
+  },
+  {
+   "id": "leg_ext",
+   "name": "Leg extension (2-in-1 machine)",
+   "group": "legs",
+   "muscles": [
+    "Quads (front thigh)"
+   ],
+   "setup": [
+    "Combo machine: set it to EXTENSION — pad in front of your ankles, back rest upright",
+    "Move the back rest until your knee lines up with the machine's pivot (the coloured dot / axle)",
+    "Shin pad just above the ankle, grab the side handles"
+   ],
+   "steps": [
+    "Straighten your legs, squeeze the top 1 s",
+    "Lower for 3 s until knees are ~90° or deeper",
+    "Hips stay down on the seat"
+   ],
+   "cue": "Lean back slightly for more stretch on the front thigh",
+   "mistakes": [
+    "Kicking the weight up",
+    "Hips lifting off the seat"
+   ],
+   "swaps": [
+    {
+     "name": "Single-leg extension",
+     "note": "Same machine, one leg"
+    },
+    {
+     "name": "Reverse Nordic / sissy squat",
+     "note": "Hold a rack, lean back from the knees"
+    },
+    {
+     "name": "Cable leg extension",
+     "note": "Ankle strap on the low pulley, sit on a bench"
+    }
+   ],
+   "gym": "Your 2-in-1: do ALL extension sets first, then switch the pad once for the curl. Switching back and forth wastes 2 minutes each time.",
+   "equipment": "Leg extension (your 2-in-1)"
+  },
+  {
+   "id": "leg_curl",
+   "name": "Lying leg curl (2-in-1 machine)",
+   "group": "legs",
+   "muscles": [
+    "Hamstrings"
+   ],
+   "setup": [
+    "Combo machine: switch to CURL — move the roller pad behind your ankles (flip the lever / pin)",
+    "Lie face down, knees just past the end of the pad so the knee lines up with the pivot",
+    "Roller pad just above the heels, hold the handles"
+   ],
+   "steps": [
+    "Curl heels to your butt, hold 1 s",
+    "Lower for 3 s to almost straight",
+    "Keep hips pressed into the pad"
+   ],
+   "cue": "Press your hips DOWN the whole rep — if they lift, the weight is too heavy",
+   "mistakes": [
+    "Hips rising to cheat",
+    "Knees on the pad (should hang just off)",
+    "Slamming down"
+   ],
+   "swaps": [
+    {
+     "name": "Seated leg curl",
+     "note": "Best version if a machine ever frees up"
+    },
+    {
+     "name": "Standing cable curl",
+     "note": "Ankle strap on the low pulley"
+    },
+    {
+     "name": "Stability ball / slider curl",
+     "note": ""
+    }
+   ],
+   "gym": "Lying is fine: for a bigger stretch, put a folded towel under your hips so they sit slightly bent.",
+   "fallback": "seated_leg_curl",
+   "equipment": "Lying leg curl (your 2-in-1)"
+  },
+  {
+   "id": "calf",
+   "name": "Calf raise (straight leg)",
+   "group": "legs",
+   "muscles": [
+    "Calves"
+   ],
+   "setup": [
+    "Calf machine, or the leg press with the balls of your feet on the bottom edge"
+   ],
+   "steps": [
+    "Rise as high as you can, 1 s squeeze",
+    "Lower for 2 s into a deep stretch and HOLD 2 s",
+    "No bouncing"
+   ],
+   "cue": "The pause in the stretch is the whole exercise",
+   "mistakes": [
+    "Bouncing",
+    "Half reps"
+   ],
+   "swaps": [
+    {
+     "name": "Smith calf raise on a plate",
+     "note": ""
+    },
+    {
+     "name": "Single-leg calf raise on a step with a dumbbell",
+     "note": ""
+    }
+   ],
+   "fallback": "leg_press",
+   "equipment": "Calf raise machine"
+  },
+  {
+   "id": "cable_crunch",
+   "name": "Cable crunch",
+   "group": "core",
+   "muscles": [
+    "Abs"
+   ],
+   "setup": [
+    "Rope on the high pulley, kneel facing the stack, rope beside your head"
+   ],
+   "steps": [
+    "Crunch down, bringing your elbows toward your knees",
+    "Round your spine — hips stay still",
+    "Come up slowly"
+   ],
+   "cue": "Curl your ribs to your hips; don't just bow down from the hips",
+   "mistakes": [
+    "Sitting back onto the heels to move the weight"
+   ],
+   "swaps": [
+    {
+     "name": "Hanging / captain's chair knee raise",
+     "note": ""
+    },
+    {
+     "name": "Ab crunch machine",
+     "note": ""
+    }
+   ],
+   "fallback": "knee_raise"
+  },
+  {
+   "id": "incline_walk",
+   "name": "Incline treadmill walk",
+   "group": "cardio",
+   "muscles": [
+    "Fat loss",
+    "Glutes",
+    "Calves"
+   ],
+   "setup": [
+    "Incline 12% (12–15% on Thursday), speed 3.0 mph / 4.8 km/h",
+    "30 minutes"
+   ],
+   "steps": [
+    "Walk tall, hands OFF the rails",
+    "If you need the rails, lower the speed instead",
+    "You can talk in short sentences — that's the pace"
+   ],
+   "cue": "Hands OFF the rails — holding them drops the burn 25–40%. Lower the speed instead.",
+   "mistakes": [
+    "Leaning back on the rails",
+    "Speed too high so you jog"
+   ],
+   "swaps": [
+    {
+     "name": "Stair climber, level 5–7",
+     "note": "18–20 min"
+    },
+    {
+     "name": "Stationary bike, steady",
+     "note": "30 min, slightly out of breath"
+    },
+    {
+     "name": "Outdoor brisk walk after dinner",
+     "note": "Counts toward steps"
+    }
+   ],
+   "fallback": "stairmaster",
+   "equipment": "Treadmill"
+  },
+  {
+   "id": "hack_squat",
+   "name": "Hack squat",
+   "group": "legs",
+   "muscles": [
+    "Quads",
+    "Glutes"
+   ],
+   "setup": [
+    "Shoulders under the pads, back flat on the back pad",
+    "Feet shoulder-width, slightly forward on the platform",
+    "Release the safety handles after the first push"
+   ],
+   "steps": [
+    "Lower for 3 s, knees travelling forward over the toes",
+    "Go as deep as your back stays flat on the pad",
+    "Drive up through the whole foot, stop short of locking"
+   ],
+   "cue": "Back glued to the pad; depth comes from the knees",
+   "mistakes": [
+    "Heels lifting",
+    "Hips peeling off the pad at the bottom",
+    "Half reps"
+   ],
+   "swaps": [
+    {
+     "name": "Deep leg press",
+     "note": "Gemini's listed alternative"
+    },
+    {
+     "name": "Smith machine squat",
+     "note": "Feet a half step forward"
+    },
+    {
+     "name": "Goblet squat to a box",
+     "note": ""
+    }
+   ],
+   "fallback": "leg_press",
+   "equipment": "Hack squat machine"
+  },
+  {
+   "id": "seated_leg_curl",
+   "name": "Seated leg curl",
+   "group": "legs",
+   "muscles": [
+    "Hamstrings (stretched)"
+   ],
+   "setup": [
+    "Knee lines up with the pivot",
+    "Thigh pad locked down snug on your thighs",
+    "Ankle pad just above the heels",
+    "Lean forward slightly for more stretch"
+   ],
+   "steps": [
+    "Curl heels under the seat, squeeze 1 s",
+    "Return for 3 s to almost straight"
+   ],
+   "cue": "Lean forward — the stretch is the point",
+   "mistakes": [
+    "Thigh pad loose so hips lift",
+    "Fast negatives"
+   ],
+   "swaps": [
+    {
+     "name": "Lying leg curl (your 2-in-1)",
+     "note": "Your gym has no seated curl: put a folded towel under your hips for more stretch"
+    },
+    {
+     "name": "Standing cable curl",
+     "note": "Ankle strap, low pulley"
+    }
+   ],
+   "gym": "Your gym: no seated curl → the app uses your 2-in-1 lying curl automatically. Do all leg-extension sets first, switch the pad once.",
+   "fallback": "leg_curl",
+   "equipment": "Seated leg curl machine"
+  },
+  {
+   "id": "incline_machine",
+   "name": "Incline machine press",
+   "group": "push",
+   "muscles": [
+    "Upper chest",
+    "Front shoulders",
+    "Triceps"
+   ],
+   "setup": [
+    "Seat so the handles start at upper-chest height",
+    "Back flat, shoulder blades pinned"
+   ],
+   "steps": [
+    "Press up and forward",
+    "Return for 2–3 s into the stretch"
+   ],
+   "cue": "Elbows slightly below the handles",
+   "mistakes": [
+    "Seat too low (shoulder takes over)"
+   ],
+   "swaps": [
+    {
+     "name": "Incline dumbbell press",
+     "note": ""
+    },
+    {
+     "name": "Smith incline press",
+     "note": ""
+    }
+   ],
+   "fallback": "incline_db",
+   "equipment": "Incline press machine"
+  },
+  {
+   "id": "dips",
+   "name": "Assisted dips",
+   "group": "push",
+   "muscles": [
+    "Lower chest",
+    "Triceps"
+   ],
+   "setup": [
+    "Assisted machine: kneel on the pad, more weight = more help",
+    "Grip the handles, arms straight"
+   ],
+   "steps": [
+    "Lean slightly forward, lower until shoulders are just below elbows",
+    "Press up without locking hard"
+   ],
+   "cue": "Slight forward lean, elbows back not out",
+   "mistakes": [
+    "Going too deep with shoulder pain",
+    "Shrugging"
+   ],
+   "swaps": [
+    {
+     "name": "Flat machine chest press",
+     "note": "Gemini's listed alternative"
+    },
+    {
+     "name": "Bench dips",
+     "note": ""
+    }
+   ],
+   "fallback": "chest_press",
+   "equipment": "Assisted dip machine"
+  },
+  {
+   "id": "cable_fly",
+   "name": "Cable fly",
+   "group": "push",
+   "muscles": [
+    "Chest"
+   ],
+   "setup": [
+    "Pulleys at shoulder height on the crossover/multi-station",
+    "Step forward one foot, slight lean"
+   ],
+   "steps": [
+    "Hug the handles together in front of your chest",
+    "Open slowly until a deep stretch"
+   ],
+   "cue": "Elbow angle stays fixed",
+   "mistakes": [
+    "Turning it into a press"
+   ],
+   "swaps": [
+    {
+     "name": "Pec deck",
+     "note": ""
+    }
+   ],
+   "fallback": "pec_deck",
+   "equipment": "Cable crossover"
+  },
+  {
+   "id": "straight_arm",
+   "name": "Straight-arm cable pulldown",
+   "group": "pull",
+   "muscles": [
+    "Lats"
+   ],
+   "setup": [
+    "Straight bar or rope on the high pulley",
+    "Step back, hinge forward 30°, arms straight"
+   ],
+   "steps": [
+    "Sweep the bar down to your thighs with straight arms",
+    "Let it rise slowly overhead to a full stretch"
+   ],
+   "cue": "Arms are levers — only the shoulders move",
+   "mistakes": [
+    "Bending elbows into a pushdown",
+    "Rocking the torso"
+   ],
+   "swaps": [
+    {
+     "name": "Dumbbell pullover",
+     "note": ""
+    }
+   ],
+   "fallback": "lat_pulldown"
+  },
+  {
+   "id": "preacher_curl",
+   "name": "Preacher / cable curl",
+   "group": "pull",
+   "muscles": [
+    "Biceps"
+   ],
+   "setup": [
+    "Preacher pad under your armpits, arms flat on the pad",
+    "Or: cable curl with straight bar, low pulley"
+   ],
+   "steps": [
+    "Curl up, squeeze",
+    "Lower for 3 s to nearly straight"
+   ],
+   "cue": "Don't lift the elbows off the pad",
+   "mistakes": [
+    "Bouncing out of the bottom"
+   ],
+   "swaps": [
+    {
+     "name": "Cable curl",
+     "note": "Gemini's listed alternative"
+    },
+    {
+     "name": "Incline dumbbell curl",
+     "note": ""
+    }
+   ],
+   "fallback": "incline_curl",
+   "equipment": "Preacher bench"
+  },
+  {
+   "id": "knee_raise",
+   "name": "Captain's chair knee raise",
+   "group": "core",
+   "muscles": [
+    "Abs",
+    "Hip flexors"
+   ],
+   "setup": [
+    "Forearms on the pads, back against the back pad",
+    "Legs hanging"
+   ],
+   "steps": [
+    "Curl knees up toward the chest, rolling the pelvis",
+    "Lower for 2 s without swinging"
+   ],
+   "cue": "Curl the hips up, don't just lift the knees",
+   "mistakes": [
+    "Swinging",
+    "Arching the back"
+   ],
+   "swaps": [
+    {
+     "name": "Cable crunch",
+     "note": "Gemini's listed alternative"
+    },
+    {
+     "name": "Lying leg raise",
+     "note": ""
+    }
+   ],
+   "fallback": "cable_crunch",
+   "equipment": "Captain's chair"
+  },
+  {
+   "id": "back_ext",
+   "name": "45° weighted back extension",
+   "group": "legs",
+   "muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Lower back"
+   ],
+   "setup": [
+    "Hip pad just below your hip bones so you can bend at the hips",
+    "Feet locked, hold a plate to your chest"
+   ],
+   "steps": [
+    "Hinge down until you feel the hamstring stretch",
+    "Squeeze glutes to rise until the body is a straight line"
+   ],
+   "cue": "Hinge at the hips, keep the back long",
+   "mistakes": [
+    "Hyper-extending at the top",
+    "Pad too high (blocks the hinge)"
+   ],
+   "swaps": [
+    {
+     "name": "Romanian deadlift",
+     "note": "Gemini's listed alternative"
+    },
+    {
+     "name": "Cable pull-through",
+     "note": ""
+    }
+   ],
+   "fallback": "rdl",
+   "equipment": "45° back extension bench"
+  },
+  {
+   "id": "bike_sit",
+   "name": "Bike SIT (sprint intervals)",
+   "group": "cardio",
+   "muscles": [
+    "Fat loss",
+    "Fitness"
+   ],
+   "setup": [
+    "Stationary bike, seat so the knee is slightly bent at the bottom",
+    "Know your heavy resistance level before you start"
+   ],
+   "steps": [
+    "3 min easy warm-up",
+    "8–10 rounds: 20 s ALL-OUT at heavy resistance / 60–70 s very easy spin",
+    "2 min cool-down"
+   ],
+   "cue": "The 20 s are truly all-out — the app counts you in",
+   "mistakes": [
+    "Sprints at medium effort",
+    "Rests too short"
+   ],
+   "swaps": [
+    {
+     "name": "Incline treadmill 15 min",
+     "note": ""
+    }
+   ],
+   "fallback": "incline_walk",
+   "equipment": "Stationary bike"
+  },
+  {
+   "id": "stairmaster",
+   "name": "StairMaster",
+   "group": "cardio",
+   "muscles": [
+    "Fat loss",
+    "Glutes"
+   ],
+   "setup": [
+    "Level 5–7",
+    "Stand tall, light fingertips on rails only for balance"
+   ],
+   "steps": [
+    "25 min steady",
+    "Full foot on each step"
+   ],
+   "cue": "Don't lean on the rails",
+   "mistakes": [
+    "Hunching over the console"
+   ],
+   "swaps": [
+    {
+     "name": "Incline treadmill 30 min",
+     "note": ""
+    }
+   ],
+   "fallback": "incline_walk",
+   "equipment": "StairMaster"
+  }
+ ]
+}

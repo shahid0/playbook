@@ -1,6 +1,6 @@
 // Cache-first so the app opens at the gym with no signal; refreshes in the background,
 // so a new version shows up the next time it's opened.
-const CACHE = "playbook-v3";
+const CACHE = "playbook-v4";
 const SHELL = ["./", "index.html", "app.css", "app.js", "core.js", "data/program.json", "data/exercises.json", "data/food.json", "icon-192.png", "audio/session-loop.m4a"];
 const cacheable = (url) => url.startsWith(self.registration.scope) || /^https:\/\/fonts\.(googleapis|gstatic)\.com\//.test(url);
 

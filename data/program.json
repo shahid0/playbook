@@ -1,114 +1,568 @@
 {
-  "_source": "Gemini's 'Max-Speed 6-Day High-Energy-Flux Blueprint (108.1 → 80–85 kg)', copied as written. Do not slow it down. Gym-specific swaps (e.g. seated leg curl → your lying leg curl) come from My gym, not from editing this plan.",
-  "goal": {"start_kg": 121, "now_kg": 108.1, "target_kg": [80, 85], "date_set": "2026-12-19", "eta": {"85": "Apr–May 2027", "80": "Jun–Jul 2027"}},
-  "phases": [
-    {"id": "blitz", "name": "Phase 1", "range_kg": [108.1, 94], "pace_kg_week": [1.4, 1.7], "weeks": "8–10", "deficit_kcal": [1300, 1500], "kcal": [2000, 2150], "protein_g": [195, 210]},
-    {"id": "mid", "name": "Phase 2", "range_kg": [94, 85], "pace_kg_week": [0.9, 1.1], "weeks": "8–10", "deficit_kcal": [900, 900], "note": "Pull the deficit from ~1,400 to ~900 kcal: drop 2 incline treadmill sessions or add +400 kcal peri-workout carbs"},
-    {"id": "final", "name": "Phase 3", "range_kg": [85, 80], "pace_kg_week": [0.6, 0.8], "weeks": "6–8"}
+ "_source": "Gemini's 'Max-Speed 6-Day High-Energy-Flux Blueprint (108.1 → 80–85 kg)', copied as written. Do not slow it down. Gym-specific swaps (e.g. seated leg curl → your lying leg curl) come from My gym, not from editing this plan.",
+ "goal": {
+  "start_kg": 121,
+  "now_kg": 108.1,
+  "target_kg": [
+   80,
+   85
   ],
-  "engine": {
-    "intake": "~2,000–2,150 kcal · 195–210 g protein",
-    "carbs": "60–70% of carbs 60–90 min pre-lift + post-lift",
-    "pre_sleep": "40 g hung curd / casein before sleep",
-    "output": "6×/wk lifting (45–50 min) + 4×/wk incline treadmill (30 min) + 2×/wk Bike SIT (15 min) + 15,000 total steps (incl. 3×10-min post-meal walks)",
-    "burn_kcal": [3400, 3600],
-    "deficit_kcal": [1300, 1500]
+  "date_set": "2026-12-19",
+  "eta": {
+   "85": "Apr–May 2027",
+   "80": "Jun–Jul 2027"
+  }
+ },
+ "phases": [
+  {
+   "id": "blitz",
+   "name": "Phase 1",
+   "range_kg": [
+    108.1,
+    94
+   ],
+   "pace_kg_week": [
+    1.4,
+    1.7
+   ],
+   "weeks": "8–10",
+   "deficit_kcal": [
+    1300,
+    1500
+   ],
+   "kcal": [
+    2000,
+    2150
+   ],
+   "protein_g": [
+    195,
+    210
+   ]
   },
-  "daily_stack": ["5 g creatine", "3 g EPA/DHA omega-3", "Electrolytes / salt", "Caffeine 200–300 mg pre-lift (>6 h before bed)", "7.5–8.5 h sleep"],
-  "autoregulation": [
-    {"if": "Lift drop >10% for 2 sessions straight OR waking HR elevated + sleep <6.5 h", "then": "2 full days off lifting + 5 days at maintenance (~3,000–3,200 kcal, extra carbs, same 200 g protein), then resume"},
-    {"if": "7-day average reaches ~94 kg", "then": "Pull deficit from ~1,400 to ~900 kcal (drop 2 incline treadmill sessions or add +400 kcal peri-workout carbs)"}
-  ],
-  "treadmill": {"incline_pct": 12, "speed_mph": 3.0, "speed_kmh": 4.8, "min": 30, "rule": "Hands OFF rails — holding them drops burn 25–40%. Lower speed instead of holding on."},
-  "bike_sit": {"warmup_min": 3, "rounds": [8, 10], "work_s": 20, "rest_s": [60, 70], "cooldown_min": 2, "rule": "20 s ALL-OUT at heavy resistance / 60–70 s very easy spin. Separate ≥3 h from lifting if possible."},
-  "week": [
-    {"day": "Mon", "id": "push_a", "name": "Push A", "focus": "Chest, shoulders, triceps", "lift_min": 45, "cardio": {"type": "treadmill", "min": 30, "incline": 12, "mph": 3.0},
-     "ex": [
-       {"id": "chest_press", "sets": 3, "reps": "6–10", "rest": 90},
-       {"id": "incline_db", "sets": 3, "reps": "8–12", "rest": 90},
-       {"id": "shoulder_press", "sets": 2, "reps": "8–10", "rest": 90},
-       {"id": "pec_deck", "sets": 1, "reps": "double drop set", "rest": 60, "tech": "0 RIR"},
-       {"id": "lateral_raise", "sets": 1, "reps": "Myo-rep set + 4 lengthened partials", "rest": 0, "tech": "myo"},
-       {"id": "oh_triceps", "sets": 3, "reps": "8–12", "rest": 60, "tech": "+4 lengthened partials on set 3"}
-     ]},
-    {"day": "Tue", "id": "pull_a", "name": "Pull A", "focus": "Back, rear delts, biceps, abs", "lift_min": 45, "cardio": {"type": "treadmill", "min": 30, "incline": 12, "mph": 3.0},
-     "ex": [
-       {"id": "lat_pulldown", "sets": 3, "reps": "8–12", "rest": 90, "tech": "+ partials on set 3"},
-       {"id": "chest_row", "sets": 3, "reps": "8–10", "rest": 90},
-       {"id": "cable_row", "sets": 2, "reps": "10–12", "rest": 90},
-       {"id": "rear_delt", "sets": 1, "reps": "Myo-rep set", "rest": 0, "tech": "myo"},
-       {"id": "incline_curl", "sets": 3, "reps": "8–12", "rest": 60, "tech": "0 RIR on set 3"},
-       {"id": "cable_crunch", "sets": 3, "reps": "10–15", "rest": 45}
-     ]},
-    {"day": "Wed", "id": "legs_a", "name": "Legs A", "focus": "Quads, hamstrings, calves", "lift_min": 45, "cardio": {"type": "bike_sit", "min": 15},
-     "ex": [
-       {"id": "hack_squat", "alt": "leg_press", "sets": 3, "reps": "6–10", "rest": 150},
-       {"id": "rdl", "sets": 3, "reps": "8–10", "rest": 120},
-       {"id": "leg_ext", "sets": 3, "reps": "10–15", "rest": 60, "tech": "+ partials on set 3"},
-       {"id": "seated_leg_curl", "sets": 3, "reps": "8–12", "rest": 60, "tech": "+ partials on set 3"},
-       {"id": "calf", "sets": 3, "reps": "10–15", "rest": 45, "tech": "2 s stretch pause + partials on set 3"}
-     ]},
-    {"day": "Thu", "id": "push_b", "name": "Push B", "focus": "Upper chest, shoulders, triceps", "lift_min": 45, "cardio": {"type": "treadmill", "min": 30, "incline": [12, 15], "mph": 3.0, "alt": "25 min StairMaster"},
-     "ex": [
-       {"id": "incline_db", "alt": "incline_machine", "sets": 3, "reps": "6–10", "rest": 90},
-       {"id": "chest_press", "alt": "dips", "sets": 3, "reps": "8–12", "rest": 90},
-       {"id": "pec_deck", "alt": "cable_fly", "sets": 2, "reps": "10–12", "rest": 60},
-       {"id": "lateral_raise", "sets": 3, "reps": "10–15", "rest": 45, "tech": "or Myo-rep"},
-       {"id": "oh_triceps", "sets": 2, "reps": "10–12", "rest": 0, "tech": "superset with pushdown"},
-       {"id": "pushdown", "sets": 2, "reps": "10–12", "rest": 60, "tech": "superset or drop set"}
-     ]},
-    {"day": "Fri", "id": "pull_b", "name": "Pull B", "focus": "Back, posture, arms, abs", "lift_min": 45, "cardio": {"type": "treadmill", "min": 30, "incline": 12, "mph": 3.0},
-     "ex": [
-       {"id": "close_pulldown", "sets": 3, "reps": "8–12", "rest": 90, "tech": "+ partials on set 3"},
-       {"id": "db_row", "alt": "chest_row", "sets": 3, "reps": "8–10", "rest": 75},
-       {"id": "straight_arm", "sets": 2, "reps": "12–15", "rest": 60},
-       {"id": "face_pull", "sets": 3, "reps": "12–15", "rest": 45},
-       {"id": "hammer_curl", "sets": 3, "reps": "8–12", "rest": 60},
-       {"id": "preacher_curl", "sets": 1, "reps": "Myo-rep set", "rest": 0, "tech": "myo"},
-       {"id": "knee_raise", "alt": "cable_crunch", "sets": 3, "reps": "10–15", "rest": 45}
-     ]},
-    {"day": "Sat", "id": "legs_b", "name": "Legs B", "focus": "Quads, glutes, hamstrings, calves", "lift_min": 45, "cardio": {"type": "bike_sit", "min": 15},
-     "ex": [
-       {"id": "smith_squat", "alt": "hack_squat", "sets": 3, "reps": "6–10", "rest": 150},
-       {"id": "back_ext", "alt": "rdl", "sets": 3, "reps": "8–12", "rest": 120},
-       {"id": "leg_press", "sets": 2, "reps": "10–12", "rest": 120},
-       {"id": "seated_leg_curl", "sets": 2, "reps": "double drop sets", "rest": 60, "tech": "drop"},
-       {"id": "leg_ext", "sets": 2, "reps": "10–15", "rest": 60, "tech": "2-up / 1-down accentuated eccentric on the final set if knees feel great"},
-       {"id": "calf", "sets": 3, "reps": "10–15", "rest": 45, "tech": "2 s pause + partials"}
-     ]},
-    {"day": "Sun", "id": "rest", "name": "Full recovery", "focus": "No weights, no hard cardio. 15k easy steps, boil prep, 8–9 h sleep.", "ex": [], "cardio": null}
-  ],
-  "techniques": {
-    "myo": "1 activation set of 12–15 reps to 0 RIR → rest 10–15 s (4–5 breaths) → 3–5 reps → repeat until you can't hit 3 reps (usually 3–4 mini-sets)",
-    "drop": "1 hard set to failure → drop the weight 25% → failure → drop 25% → failure",
-    "partials": "After full-range failure, 3–5 half reps in the stretched half of the movement",
-    "rir": "Compounds 1 RIR, final machine compound set 0 RIR; isolations 0–1 RIR"
+  {
+   "id": "mid",
+   "name": "Phase 2",
+   "range_kg": [
+    94,
+    85
+   ],
+   "pace_kg_week": [
+    0.9,
+    1.1
+   ],
+   "weeks": "8–10",
+   "deficit_kcal": [
+    900,
+    900
+   ],
+   "note": "Pull the deficit from ~1,400 to ~900 kcal: drop 2 incline treadmill sessions or add +400 kcal peri-workout carbs"
   },
-  "evening": [
-    {"t": "17:00", "label": "Off work · pre-lift carbs", "detail": "60–70% of today's carbs go 60–90 min pre-lift + post-lift. Caffeine 200–300 mg now"},
-    {"t": "17:25", "label": "At the gym", "detail": "2 ramp sets on exercise 1 (50% × 6, 75% × 3)"},
-    {"t": "17:30", "label": "Lift", "detail": "45–50 min"},
-    {"t": "18:20", "label": "Cardio", "detail": "Incline treadmill 30 min (12%, 3.0 mph, hands off) — or Bike SIT 15 min on legs days"},
-    {"t": "19:00", "label": "Home · dinner", "detail": "Post-lift carbs + protein"},
-    {"t": "19:30", "label": "Post-meal walk", "detail": "10 min right after eating, then walk until 15,000 steps"},
-    {"t": "22:30", "label": "Before bed", "detail": "40 g protein: hung curd / casein. Lights out for 7.5–8.5 h"}
+  {
+   "id": "final",
+   "name": "Phase 3",
+   "range_kg": [
+    85,
+    80
+   ],
+   "pace_kg_week": [
+    0.6,
+    0.8
+   ],
+   "weeks": "6–8"
+  }
+ ],
+ "engine": {
+  "intake": "~2,000–2,150 kcal · 195–210 g protein",
+  "carbs": "60–70% of carbs 60–90 min pre-lift + post-lift",
+  "pre_sleep": "40 g hung curd / casein before sleep",
+  "output": "6×/wk lifting (45–50 min) + 4×/wk incline treadmill (30 min) + 2×/wk Bike SIT (15 min) + 15,000 total steps (incl. 3×10-min post-meal walks)",
+  "burn_kcal": [
+   3400,
+   3600
   ],
-  "rest_day_evening": [
-    {"t": "17:00", "label": "Off work", "detail": "No weights, no hard cardio"},
-    {"t": "17:30", "label": "Boil prep", "detail": "Chicken, eggs, rice, daal, hung curd for the week"},
-    {"t": "19:00", "label": "Dinner + walk", "detail": "10-min post-meal walk, then easy steps to 15,000"},
-    {"t": "22:00", "label": "Sleep early", "detail": "8–9 h"}
+  "deficit_kcal": [
+   1300,
+   1500
+  ]
+ },
+ "daily_stack": [
+  "5 g creatine",
+  "3 g EPA/DHA omega-3",
+  "Electrolytes / salt",
+  "Caffeine 200–300 mg pre-lift (>6 h before bed)",
+  "7.5–8.5 h sleep"
+ ],
+ "autoregulation": [
+  {
+   "if": "Lift drop >10% for 2 sessions straight OR waking HR elevated + sleep <6.5 h",
+   "then": "2 full days off lifting + 5 days at maintenance (~3,000–3,200 kcal, extra carbs, same 200 g protein), then resume"
+  },
+  {
+   "if": "7-day average reaches ~94 kg",
+   "then": "Pull deficit from ~1,400 to ~900 kcal (drop 2 incline treadmill sessions or add +400 kcal peri-workout carbs)"
+  }
+ ],
+ "treadmill": {
+  "incline_pct": 12,
+  "speed_mph": 3.0,
+  "speed_kmh": 4.8,
+  "min": 30,
+  "rule": "Hands OFF rails — holding them drops burn 25–40%. Lower speed instead of holding on."
+ },
+ "bike_sit": {
+  "warmup_min": 3,
+  "rounds": [
+   8,
+   10
   ],
-  "express": {"_note": "Added by the app, not part of Gemini's plan: used only when you'd otherwise skip the session entirely.", "rule": "First 2 exercises × all sets + first isolation, antagonist pairs, 60 s rest, ~25 min"},
-  "missed": {
-    "rule": "The plan is a queue, not a calendar. A missed session moves to the next day; Sunday absorbs it. Never two sessions in one day.",
-    "cases": [
-      {"missed": "1 session", "do": "Shift: do it tomorrow. Sunday becomes a training day this week only."},
-      {"missed": "2 sessions in a week", "do": "Skip the older one, do the newer one."},
-      {"missed": "3+ days (sick, travel)", "do": "Restart the week at Push A."},
-      {"missed": "Only 25 minutes", "do": "Express session instead of missing it."}
+  "work_s": 20,
+  "rest_s": [
+   60,
+   70
+  ],
+  "cooldown_min": 2,
+  "rule": "20 s ALL-OUT at heavy resistance / 60–70 s very easy spin. Separate ≥3 h from lifting if possible."
+ },
+ "week": [
+  {
+   "day": "Mon",
+   "id": "push_a",
+   "name": "Push A",
+   "focus": "Chest, shoulders, triceps",
+   "lift_min": 45,
+   "cardio": {
+    "type": "treadmill",
+    "min": 30,
+    "incline": 12,
+    "mph": 3.0
+   },
+   "ex": [
+    {
+     "id": "chest_press",
+     "sets": 3,
+     "reps": "6–10",
+     "rest": 90
+    },
+    {
+     "id": "incline_db",
+     "sets": 3,
+     "reps": "8–12",
+     "rest": 90
+    },
+    {
+     "id": "shoulder_press",
+     "sets": 2,
+     "reps": "8–10",
+     "rest": 90
+    },
+    {
+     "id": "pec_deck",
+     "sets": 1,
+     "reps": "double drop set",
+     "rest": 60,
+     "tech": "0 RIR"
+    },
+    {
+     "id": "lateral_raise",
+     "sets": 1,
+     "reps": "Myo-rep set + 4 lengthened partials",
+     "rest": 0,
+     "tech": "myo"
+    },
+    {
+     "id": "oh_triceps",
+     "sets": 3,
+     "reps": "8–12",
+     "rest": 60,
+     "tech": "+4 lengthened partials on set 3"
+    }
+   ]
+  },
+  {
+   "day": "Tue",
+   "id": "pull_a",
+   "name": "Pull A",
+   "focus": "Back, rear delts, biceps, abs",
+   "lift_min": 45,
+   "cardio": {
+    "type": "treadmill",
+    "min": 30,
+    "incline": 12,
+    "mph": 3.0
+   },
+   "ex": [
+    {
+     "id": "lat_pulldown",
+     "sets": 3,
+     "reps": "8–12",
+     "rest": 90,
+     "tech": "+ partials on set 3"
+    },
+    {
+     "id": "chest_row",
+     "sets": 3,
+     "reps": "8–10",
+     "rest": 90
+    },
+    {
+     "id": "cable_row",
+     "sets": 2,
+     "reps": "10–12",
+     "rest": 90
+    },
+    {
+     "id": "rear_delt",
+     "sets": 1,
+     "reps": "Myo-rep set",
+     "rest": 0,
+     "tech": "myo"
+    },
+    {
+     "id": "incline_curl",
+     "sets": 3,
+     "reps": "8–12",
+     "rest": 60,
+     "tech": "0 RIR on set 3"
+    },
+    {
+     "id": "cable_crunch",
+     "sets": 3,
+     "reps": "10–15",
+     "rest": 45
+    }
+   ]
+  },
+  {
+   "day": "Wed",
+   "id": "legs_a",
+   "name": "Legs A",
+   "focus": "Quads, hamstrings, calves",
+   "lift_min": 45,
+   "cardio": {
+    "type": "bike_sit",
+    "min": 15
+   },
+   "ex": [
+    {
+     "id": "hack_squat",
+     "alt": "leg_press",
+     "sets": 3,
+     "reps": "6–10",
+     "rest": 150
+    },
+    {
+     "id": "rdl",
+     "sets": 3,
+     "reps": "8–10",
+     "rest": 120
+    },
+    {
+     "id": "leg_ext",
+     "sets": 3,
+     "reps": "10–15",
+     "rest": 60,
+     "tech": "+ partials on set 3"
+    },
+    {
+     "id": "seated_leg_curl",
+     "sets": 3,
+     "reps": "8–12",
+     "rest": 60,
+     "tech": "+ partials on set 3"
+    },
+    {
+     "id": "calf",
+     "sets": 3,
+     "reps": "10–15",
+     "rest": 45,
+     "tech": "2 s stretch pause + partials on set 3"
+    }
+   ]
+  },
+  {
+   "day": "Thu",
+   "id": "push_b",
+   "name": "Push B",
+   "focus": "Upper chest, shoulders, triceps",
+   "lift_min": 45,
+   "cardio": {
+    "type": "treadmill",
+    "min": 30,
+    "incline": [
+     12,
+     15
     ],
-    "streak": "Weekly streak: a week counts when 5 of 6 sessions are done."
+    "mph": 3.0,
+    "alt": "25 min StairMaster"
+   },
+   "ex": [
+    {
+     "id": "incline_db",
+     "alt": "incline_machine",
+     "sets": 3,
+     "reps": "6–10",
+     "rest": 90
+    },
+    {
+     "id": "chest_press",
+     "alt": "dips",
+     "sets": 3,
+     "reps": "8–12",
+     "rest": 90
+    },
+    {
+     "id": "pec_deck",
+     "alt": "cable_fly",
+     "sets": 2,
+     "reps": "10–12",
+     "rest": 60
+    },
+    {
+     "id": "lateral_raise",
+     "sets": 3,
+     "reps": "10–15",
+     "rest": 45,
+     "tech": "or Myo-rep"
+    },
+    {
+     "id": "oh_triceps",
+     "sets": 2,
+     "reps": "10–12",
+     "rest": 0,
+     "tech": "superset with pushdown"
+    },
+    {
+     "id": "pushdown",
+     "sets": 2,
+     "reps": "10–12",
+     "rest": 60,
+     "tech": "superset or drop set"
+    }
+   ]
   },
-  "habits": ["195–210 g protein", "15,000 steps", "3×10-min post-meal walks", "Lift + cardio done", "Creatine 5 g + omega-3 3 g", "Electrolytes", "40 g protein before bed", "7.5–8.5 h sleep"]
+  {
+   "day": "Fri",
+   "id": "pull_b",
+   "name": "Pull B",
+   "focus": "Back, posture, arms, abs",
+   "lift_min": 45,
+   "cardio": {
+    "type": "treadmill",
+    "min": 30,
+    "incline": 12,
+    "mph": 3.0
+   },
+   "ex": [
+    {
+     "id": "close_pulldown",
+     "sets": 3,
+     "reps": "8–12",
+     "rest": 90,
+     "tech": "+ partials on set 3"
+    },
+    {
+     "id": "db_row",
+     "alt": "chest_row",
+     "sets": 3,
+     "reps": "8–10",
+     "rest": 75
+    },
+    {
+     "id": "straight_arm",
+     "sets": 2,
+     "reps": "12–15",
+     "rest": 60
+    },
+    {
+     "id": "face_pull",
+     "sets": 3,
+     "reps": "12–15",
+     "rest": 45
+    },
+    {
+     "id": "hammer_curl",
+     "sets": 3,
+     "reps": "8–12",
+     "rest": 60
+    },
+    {
+     "id": "preacher_curl",
+     "sets": 1,
+     "reps": "Myo-rep set",
+     "rest": 0,
+     "tech": "myo"
+    },
+    {
+     "id": "knee_raise",
+     "alt": "cable_crunch",
+     "sets": 3,
+     "reps": "10–15",
+     "rest": 45
+    }
+   ]
+  },
+  {
+   "day": "Sat",
+   "id": "legs_b",
+   "name": "Legs B",
+   "focus": "Quads, glutes, hamstrings, calves",
+   "lift_min": 45,
+   "cardio": {
+    "type": "bike_sit",
+    "min": 15
+   },
+   "ex": [
+    {
+     "id": "smith_squat",
+     "alt": "hack_squat",
+     "sets": 3,
+     "reps": "6–10",
+     "rest": 150
+    },
+    {
+     "id": "back_ext",
+     "alt": "rdl",
+     "sets": 3,
+     "reps": "8–12",
+     "rest": 120
+    },
+    {
+     "id": "leg_press",
+     "sets": 2,
+     "reps": "10–12",
+     "rest": 120
+    },
+    {
+     "id": "seated_leg_curl",
+     "sets": 2,
+     "reps": "double drop sets",
+     "rest": 60,
+     "tech": "drop"
+    },
+    {
+     "id": "leg_ext",
+     "sets": 2,
+     "reps": "10–15",
+     "rest": 60,
+     "tech": "2-up / 1-down accentuated eccentric on the final set if knees feel great"
+    },
+    {
+     "id": "calf",
+     "sets": 3,
+     "reps": "10–15",
+     "rest": 45,
+     "tech": "2 s pause + partials"
+    }
+   ]
+  },
+  {
+   "day": "Sun",
+   "id": "rest",
+   "name": "Full recovery",
+   "focus": "No weights, no hard cardio. 15k easy steps, boil prep, 8–9 h sleep.",
+   "ex": [],
+   "cardio": null
+  }
+ ],
+ "techniques": {
+  "myo": "1 activation set of 12–15 reps to 0 RIR → rest 10–15 s (4–5 breaths) → 3–5 reps → repeat until you can't hit 3 reps (usually 3–4 mini-sets)",
+  "drop": "1 hard set to failure → drop the weight 25% → failure → drop 25% → failure",
+  "partials": "After full-range failure, 3–5 half reps in the stretched half of the movement",
+  "rir": "Compounds 1 RIR, final machine compound set 0 RIR; isolations 0–1 RIR"
+ },
+ "evening": [
+  {
+   "t": "17:00",
+   "label": "Work ends. Eat before the gym",
+   "detail": "Rice + chicken + banana. Most of today's rice goes before and after the gym. Coffee now (200–300 mg caffeine)."
+  },
+  {
+   "t": "17:25",
+   "label": "At the gym",
+   "detail": "Warm up: 2 light sets of the first exercise."
+  },
+  {
+   "t": "17:30",
+   "label": "Lift weights",
+   "detail": "45–50 minutes. The app shows each exercise."
+  },
+  {
+   "t": "18:20",
+   "label": "Cardio",
+   "detail": "Treadmill 30 min (12% incline, 3.0 mph, hands off). Legs days: bike sprints 15 min."
+  },
+  {
+   "t": "19:00",
+   "label": "Home. Dinner",
+   "detail": "Rice + chicken + salad."
+  },
+  {
+   "t": "19:30",
+   "label": "Walk",
+   "detail": "10 minutes after dinner. Then walk until 15,000 steps."
+  },
+  {
+   "t": "22:30",
+   "label": "Before bed",
+   "detail": "40 g protein: hung curd. Sleep 7.5–8.5 hours."
+  }
+ ],
+ "rest_day_evening": [
+  {
+   "t": "17:00",
+   "label": "Work ends. No gym today",
+   "detail": "No weights. No hard cardio."
+  },
+  {
+   "t": "17:30",
+   "label": "Cook for the week",
+   "detail": "Chicken, eggs, rice, daal, hung curd."
+  },
+  {
+   "t": "19:00",
+   "label": "Dinner. Then walk",
+   "detail": "Walk 10 minutes after dinner. Easy steps until 15,000."
+  },
+  {
+   "t": "22:00",
+   "label": "Sleep early",
+   "detail": "8–9 hours."
+  }
+ ],
+ "express": {
+  "_note": "Added by the app, not part of Gemini's plan: used only when you'd otherwise skip the session entirely.",
+  "rule": "First 2 exercises × all sets + first isolation, antagonist pairs, 60 s rest, ~25 min"
+ },
+ "missed": {
+  "rule": "The plan is a queue, not a calendar. A missed session moves to the next day; Sunday absorbs it. Never two sessions in one day.",
+  "cases": [
+   {
+    "missed": "1 session",
+    "do": "Shift: do it tomorrow. Sunday becomes a training day this week only."
+   },
+   {
+    "missed": "2 sessions in a week",
+    "do": "Skip the older one, do the newer one."
+   },
+   {
+    "missed": "3+ days (sick, travel)",
+    "do": "Restart the week at Push A."
+   },
+   {
+    "missed": "Only 25 minutes",
+    "do": "Express session instead of missing it."
+   }
+  ],
+  "streak": "Weekly streak: a week counts when 5 of 6 sessions are done."
+ },
+ "habits": [
+  "Protein 195–210 g",
+  "15,000 steps",
+  "Walk 10 min after each meal (3 times)",
+  "Gym + cardio done",
+  "Creatine 5 g + omega-3 3 g",
+  "Electrolytes (salt drink)",
+  "40 g protein before bed",
+  "Sleep 7.5–8.5 hours"
+ ]
 }

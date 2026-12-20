@@ -129,11 +129,11 @@ export function projection(kg, target, phases, today) {
 // Alerts that change what you do today. Each comes straight from the plan's rules.
 export function alerts({ stats, phase, checkin, drops, hrBaseline }) {
   const out = [];
-  if (drops.length) out.push({ level: "stop", key: "drop", text: "Lifts dropped >10% for 2 sessions straight", action: "2 full days off lifting + 5 days at maintenance (~3,000–3,200 kcal, extra carbs, same 200 g protein), then resume." });
+  if (drops.length) out.push({ level: "stop", key: "drop", text: "You got weaker 2 workouts in a row", action: "Your body needs a break. Take 2 days with no gym. Then eat more for 5 days: about 3,000–3,200 kcal (more rice and roti), protein still 200 g. Then start again." });
   const hrUp = checkin?.hr && hrBaseline && checkin.hr >= hrBaseline + 5;
-  if (hrUp && checkin.sleep != null && checkin.sleep < 6.5) out.push({ level: "stop", key: "hr", text: "Waking HR up and sleep under 6.5 h", action: "2 full days off lifting + 5 days at maintenance, then resume." });
-  if (stats.now != null && stats.now <= 94 && phase.id !== "blitz") out.push({ level: "info", key: "phase2", text: "You've reached ~94 kg: Phase 2", action: "Pull the deficit from ~1,400 to ~900 kcal: drop 2 incline treadmill sessions or add +400 kcal peri-workout carbs." });
-  if (stats.rate != null && phase.id === "blitz" && stats.rate < phase.pace_kg_week[0]) out.push({ level: "warn", key: "slow", text: `Losing ${stats.rate.toFixed(1)} kg/week — below Phase 1 pace (1.4–1.7)`, action: "Check the basics: 15,000 steps, hands off the treadmill rails, protein 195–210 g, kcal 2,000–2,150." });
+  if (hrUp && checkin.sleep != null && checkin.sleep < 6.5) out.push({ level: "stop", key: "hr", text: "Heart rate is high and you slept under 6.5 hours", action: "Your body is tired. Take 2 days with no gym. Eat more for 5 days (about 3,000–3,200 kcal). Then start again." });
+  if (stats.now != null && stats.now <= 94 && phase.id !== "blitz") out.push({ level: "info", key: "phase2", text: "You reached 94 kg. Phase 2 starts", action: "Eat a bit more now: add about 400 kcal of rice or roti around the gym. Or do 2 fewer treadmill days each week." });
+  if (stats.rate != null && phase.id === "blitz" && stats.rate < phase.pace_kg_week[0]) out.push({ level: "warn", key: "slow", text: `You lose ${stats.rate.toFixed(1)} kg a week. The plan is 1.4–1.7`, action: "Check: 15,000 steps every day. Hands off the treadmill rails. Protein 195–210 g. Food 2,000–2,150 kcal." });
   return out;
 }
 

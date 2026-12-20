@@ -17,7 +17,7 @@
    "kcal": 420,
    "p": 40,
    "carbs": "low",
-   "pick": "3 whole eggs + 4 egg whites bhurji + cucumber",
+   "pick": "3 eggs + 4 egg whites, cooked (bhurji). Cucumber.",
    "alt": "300 g hung curd + 2 boiled eggs"
   },
   {
@@ -27,19 +27,19 @@
    "p": 50,
    "carbs": "low",
    "pick": "180 g chicken salad bowl + ½ roti + dahi",
-   "alt": "Chicken keema + peas + salad"
+   "alt": "Chicken keema with peas + salad"
   },
   {
-   "slot": "Pre-lift",
+   "slot": "Before gym",
    "time": "16:30",
    "kcal": 380,
    "p": 30,
    "carbs": "high",
-   "pick": "1 cup batch rice + 100 g chicken + 1 banana (60–90 min before lifting)",
+   "pick": "1 cup rice + 100 g chicken + 1 banana. Eat 60–90 min before the gym.",
    "alt": "50 g oats in water + 1 scoop whey + 1 banana"
   },
   {
-   "slot": "Post-lift dinner",
+   "slot": "Dinner (after gym)",
    "time": "19:00",
    "kcal": 650,
    "p": 50,
@@ -53,7 +53,7 @@
    "kcal": 220,
    "p": 40,
    "carbs": "none",
-   "pick": "300 g hung curd + ½ scoop whey/casein (40 g slow protein)",
+   "pick": "300 g hung curd + ½ scoop whey (slow protein for the night)",
    "alt": "1 glass milk + 1 scoop casein"
   }
  ],
@@ -64,13 +64,13 @@
  "batch_prep": {
   "when": "Sunday 17:30 + Wednesday after dinner (15 min)",
   "steps": [
-   "1 kg boneless chicken: boil with salt, pepper, haldi, ginger-garlic for 20 min → 6 portions of ~160 g. Keep the yakhni",
-   "12 eggs: boil 10 min, cold water 5 min, fridge with shells on",
-   "3 cups rice: boil and drain, cool fast, fridge. Cooled + reheated rice is fine for 3 days",
-   "Hang 1 kg dahi in a cloth overnight → ~500 g hung curd",
-   "Chop a tub of cucumber, onion, tomato with lemon and salt"
+   "Boil 1 kg chicken with salt, pepper, haldi, ginger-garlic. 20 minutes. Cut into 6 portions. Keep the water (yakhni).",
+   "Boil 12 eggs. 10 minutes. Then cold water 5 minutes. Keep in the fridge.",
+   "Boil 3 cups rice. Drain. Cool fast. Fridge. Good for 3 days.",
+   "Put 1 kg dahi in a cloth. Hang it in the fridge overnight = about 500 g hung curd.",
+   "Cut cucumber, onion, tomato. Add lemon and salt. Keep in a box."
   ],
-  "boxes": "6 lunch boxes: 160 g chicken + 1 cup rice + salad. Grab one each morning."
+  "boxes": "Make 6 lunch boxes: 160 g chicken + 1 cup rice + salad. Take 1 each morning."
  },
  "new_recipes": [
   {
@@ -201,17 +201,17 @@
  "eat_out": [
   {
    "place": "Biryani shop",
-   "do": "1 plate, ask for chicken leg piece + raita + salad, leave the oil at the bottom",
+   "do": "1 plate. Ask for chicken leg piece, raita and salad. Leave the oil at the bottom.",
    "kcal": 750
   },
   {
    "place": "BBQ / tikka",
-   "do": "Chicken tikka or seekh kebab + 1 roti + salad. Skip naan",
+   "do": "Chicken tikka or seekh kebab + 1 roti + salad. No naan.",
    "kcal": 550
   },
   {
    "place": "Shawarma",
-   "do": "Chicken shawarma plate, no fries, garlic sauce on the side",
+   "do": "Chicken shawarma plate. No fries. Garlic sauce on the side.",
    "kcal": 600
   }
  ],
@@ -676,5 +676,153 @@
    "how": "About 1 teaspoon per dish when you start cooking",
    "hand": "1 thumb tip"
   }
- ]
+ ],
+ "breakfasts": [
+  {
+   "n": "Egg bhurji",
+   "what": "3 eggs + 4 egg whites, onion, tomato, 1 tsp oil. Cucumber.",
+   "kcal": 420,
+   "p": 40
+  },
+  {
+   "n": "Hung curd + eggs",
+   "what": "300 g hung curd + 2 boiled eggs + cucumber",
+   "kcal": 420,
+   "p": 42
+  },
+  {
+   "n": "Oats + whey",
+   "what": "40 g oats in water + 1 scoop whey + 1 boiled egg",
+   "kcal": 400,
+   "p": 37
+  },
+  {
+   "n": "Chicken + egg wrap",
+   "what": "1 roti + 100 g batch chicken + 2 egg whites + salad",
+   "kcal": 430,
+   "p": 40
+  },
+  {
+   "n": "Chana chaat + eggs",
+   "what": "1 cup boiled chana + 3 egg whites + onion, tomato, lemon",
+   "kcal": 410,
+   "p": 35
+  }
+ ],
+ "snacks": {
+  "note": "Need more protein today? Pick 1 or 2.",
+  "items": [
+   {
+    "n": "2 boiled eggs",
+    "kcal": 150,
+    "p": 12
+   },
+   {
+    "n": "1 cup hung curd",
+    "kcal": 150,
+    "p": 18
+   },
+   {
+    "n": "1 scoop whey in water",
+    "kcal": 120,
+    "p": 24
+   },
+   {
+    "n": "100 g batch chicken",
+    "kcal": 165,
+    "p": 31
+   },
+   {
+    "n": "1 glass milk",
+    "kcal": 150,
+    "p": 8
+   },
+   {
+    "n": "Roasted chana (40 g)",
+    "kcal": 150,
+    "p": 8
+   },
+   {
+    "n": "Bowl of chicken yakhni",
+    "kcal": 50,
+    "p": 3
+   },
+   {
+    "n": "1 fruit (apple, guava, orange)",
+    "kcal": 80,
+    "p": 1
+   }
+  ]
+ },
+ "traps": [
+  {
+   "n": "A second plate of rice",
+   "why": "1 extra cup = about 200 kcal. Take 1 plate. Put the pot away."
+  },
+  {
+   "n": "Oil you cannot see",
+   "why": "Shop curry, paratha and fried snacks have 300–500 kcal of oil each."
+  },
+  {
+   "n": "Sugary drinks",
+   "why": "Cola, juice, sweet lassi: lots of sugar, no fullness."
+  },
+  {
+   "n": "Eating too little",
+   "why": "Below 2,000 kcal you get weak at the gym. Eat the full plan."
+  },
+  {
+   "n": "Weekend 'cheat' days",
+   "why": "2 big days can remove the week's progress. 1 normal shop meal is OK."
+  }
+ ],
+ "grocery": {
+  "note": "For 1 week (6 gym days + 1 rest day).",
+  "items": [
+   {
+    "group": "Protein",
+    "list": [
+     "Chicken breast, boneless — 3 kg",
+     "Eggs — 30",
+     "Dahi (plain yogurt) — 4 kg (2 kg becomes hung curd)",
+     "Whey protein — 1 tub (lasts ~1 month)",
+     "Milk — 2 litres",
+     "Daal (masoor or moong) — 500 g",
+     "Chana / lobia (dry) — 500 g"
+    ]
+   },
+   {
+    "group": "Carbs",
+    "list": [
+     "Rice — 3 kg",
+     "Atta (for roti) — 2 kg",
+     "Oats — 500 g",
+     "Bananas — 12",
+     "Potatoes — 1 kg"
+    ]
+   },
+   {
+    "group": "Vegetables",
+    "list": [
+     "Cucumber — 2 kg",
+     "Tomatoes — 2 kg",
+     "Onions — 2 kg",
+     "Carrots, peas, cabbage, capsicum — 1 kg each",
+     "Lemons — 10",
+     "Green chillies, ginger, garlic, coriander, mint"
+    ]
+   },
+   {
+    "group": "Other",
+    "list": [
+     "Cooking oil — small bottle (1 tsp per dish)",
+     "Salt, black pepper, haldi, red chilli, garam masala, zeera, chaat masala",
+     "Soy sauce",
+     "Creatine — 5 g per day",
+     "Omega-3 — 3 g per day",
+     "Electrolyte salts / ORS"
+    ]
+   }
+  ]
+ }
 }
